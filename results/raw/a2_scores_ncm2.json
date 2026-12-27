@@ -1,0 +1,236 @@
+{
+ "barriers": {
+  "real_text": {
+   "genppl": 12.200644969264994,
+   "entropy": 3.5979125440807467,
+   "novelty_4gram": 0.19328921319866085,
+   "stutter_rate": 0.0014208067934645635,
+   "share_with_stutter": 0.0859375,
+   "words": 68.8984375,
+   "tokens": 85.796875,
+   "n": 128
+  },
+  "word_shuffled": {
+   "genppl": 595.9914942416058,
+   "entropy": 3.580682203728239,
+   "novelty_4gram": 0.9828990203940129,
+   "stutter_rate": 0.02012649996501962,
+   "share_with_stutter": 0.640625,
+   "words": 68.8984375,
+   "tokens": 83.9765625,
+   "n": 128
+  },
+  "one_sentence_x10": {
+   "genppl": 1.86459844554533,
+   "entropy": 2.0255548524321743,
+   "novelty_4gram": 0.4473038656246726,
+   "stutter_rate": 0.0634351461256907,
+   "share_with_stutter": 0.078125,
+   "words": 70.859375,
+   "tokens": 83.203125,
+   "n": 128
+  }
+ },
+ "runs": {
+  "ncm2_s1": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 1,
+   "steps": 21626,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 138.98229773666662,
+     "entropy": 3.3767862768414396,
+     "novelty_4gram": 0.6004360961493769,
+     "stutter_rate": 0.061882064210518416,
+     "share_with_stutter": 0.8671875,
+     "words": 58.8984375,
+     "tokens": 72.078125,
+     "n": 128,
+     "minute": 15,
+     "step": 1385,
+     "val_loss": 4.956483840942383,
+     "examples": [
+      " room. He wanted to keep his mom, but he also had a weird boy.\n\nOne day, Tim Tim went to the big room with a big Maybe he was very room could. He always knew he needed needed, but he dinner all. history. Tim was very happy to have a a safe place to care.\n",
+      " was happy to take of day. They both learned a small, he always helpful to help others.\n",
+      " talking talking and they were flying they were going to home.\n"
+     ]
+    },
+    {
+     "genppl": 105.38098800583502,
+     "entropy": 3.3282287916549986,
+     "novelty_4gram": 0.5294550521380099,
+     "stutter_rate": 0.05766945060026965,
+     "share_with_stutter": 0.8359375,
+     "words": 58.53125,
+     "tokens": 73.390625,
+     "n": 128,
+     "minute": 30,
+     "step": 2797,
+     "val_loss": 4.717894956469536,
+     "examples": [
+      " go. He wanted to go to his mom, he would let the door to explore.\nOne day, Tim and Tim went home with a big, colorful, on some room. He put the cake on the food, and Tim Tim was very happy. He loved to wait the right right place upon place to find out out sticks.\nOne day, Tim went inside to his room. Tim went with his trip to play. Tim was anything. He smiled and said, \"Yes, clean! She put on the coat, Spot in a hole. Tim was scared and scared, but Tim tried to get up the ball back back",
+      " was happy to buy the bird. They were both happy that they had words.\n\"Wow, look look that pretty bracelet,\" said Tim.\n\"Be good. You are good like to job and their others. and you have you. Do want to walk home?\" The squirrel said, \"I want to be my my home here.\"\n helps helps park available.\" The little bug said, \"Yes,, I will have an have to to do you!\"\n\"But they were very watched the cream!\" Sue said. \"Yes, they food.\" The bird box box from the mail. It is not easy. We are",
+      " found a magic, red ball. The red said home, \"That friendship is a picture!\" They became good happy.\n"
+     ]
+    },
+    {
+     "genppl": 105.57740139822353,
+     "entropy": 3.469261547855943,
+     "novelty_4gram": 0.5600725515269213,
+     "stutter_rate": 0.04078599285144925,
+     "share_with_stutter": 0.8203125,
+     "words": 63.671875,
+     "tokens": 76.7421875,
+     "n": 128,
+     "minute": 60,
+     "step": 5635,
+     "val_loss": 4.540110304951668,
+     "examples": [
+      " kitchen. She wanted to make her mom was happy, but didn't want some treats. One day, she found a big cake, a big oven with a cake. The cake was making a big cake of the cake home, and left the pasta anymore. Sue loved loved popcorn out for making meals and making dinner dinner for for everyone.\nOne day, Sue went back to home. Then he went to look at the dinner. But his mom did not want wait to eat. The empty pot saw a big smell and a ball in the hole. She Tim thought it was it, but Tim tried to the door open the ball back",
+      " was happy to cake at them. It to eat the carrot and said, \"Lily, do you have look at that shop, but MrMr. Mr. You are good pets. those are herbs for your friends. Do you to have some?\"\nThe farmer looked up and spoke to him. She was waiting for theucky. He gave Mia a cow on the farm. She said, \"Yes, I will offer you, you have your surprise, what happened?\"\nThe farmer smiled at the little pot. She smiled and smiled too too. They ate them from the kitchen from the oven. It is not yummy. We are",
+      " she talking her.\n\"Mom, look at this letter card. \"I showed me?\" Sue guess. \"I can can find a big dog. Maybe we have the path. They will see you.\"\nThey swam and swam. They found out of their names. They were were surprised. They had never to the story. They discovered more and line. They found a sign near that the cake. And the is than Sara and friends. Sometimes we have a good time when opens safe. She found a boy. We can write and rest.\n\n"
+     ]
+    },
+    {
+     "genppl": 81.55393575481564,
+     "entropy": 3.388253535108969,
+     "novelty_4gram": 0.4801961002720785,
+     "stutter_rate": 0.04124019206768611,
+     "share_with_stutter": 0.8125,
+     "words": 57.84375,
+     "tokens": 71.7421875,
+     "n": 128,
+     "minute": 120,
+     "step": 11091,
+     "val_loss": 4.353735730051994,
+     "examples": [
+      " wanted dinner. He wanted to take, his mom sad, but he did not want eat. One day, Tim saw a big, funny funny frog. He was very very angry. His friends looked at the small fish, and he was very happy. He was big big for all his friends. to smell all day, like it.\nOne day, Tim went back to his home. He went to ride with his family. But his his mom remembered the ball. But then then, he saw a big, pretty ball, Spot in the hole. Tim was scared and scared, but he tried tried to get the ball, but",
+      " was Lily pick up the bench. She sees a happy bird and he says, \"Ben, you look at that that is scary. The big bird is so! You are too good to eat things for you. But you have to be dream?\"\nThe bird is sad and says, \"I want to sleep in my cereal and here",
+      " big, talking cat. He ran to the park The cat said, \"I can help me help, Tim!\"\nBut that day, a dog named Tim was counting. Tim loved Tim. Tim was very and brave. He tried to catch it, so he was so fast. He used his mom to plants and saw Tim. They could not strong strong trees and, happen. Tim started to point at all at and cat with his friends. The cat was thoughtful and nice. But when he lost, Tim found a smart smart cat to relax.\n"
+     ]
+    },
+    {
+     "genppl": 75.42477766026474,
+     "entropy": 3.4828288831881618,
+     "novelty_4gram": 0.4696336314956239,
+     "stutter_rate": 0.035382933645174,
+     "share_with_stutter": 0.8046875,
+     "words": 61.5078125,
+     "tokens": 75.9609375,
+     "n": 128,
+     "minute": 240,
+     "step": 21626,
+     "val_loss": 4.140355549752712,
+     "examples": [
+      " cake. He wanted to go to show her mom, but mom said no no to eat.. One day, Tom saw a big, funny boat. The tasteelly\". there was always.. always laughed and knew because his mom ate his eat rice anymore. Tom loved soup for for making food food for dinner. everyone was happy.\nOne day, Tom Tom was a hot day. He went to look at his pasta. But his mom was not wait to wait. He put on his hat, a hat and saw a hole in the hole. Tom tried to it. Tim tried to open it, but the open kicked it",
+      " wanted to roll it up. It wanted to to eat, so he said, \"Hi, you look at this and say, \"Hi, study. Fox. You are good friends like the park and their colors. Can you have like some?\"\nBen thought for a moment He said, \"I want to sell our kids. It was so much fun!\" Sue was ready. He said, \"Yes, I want to, you to play with with you!\"\nSo, they both join Sue as Sue watched watched. They laughed and had fun. Tim the swing from on again..But Sue are not alone. We are",
+      " found a big envelope. Spot ran to the dog. The dog lost his name. The dog and dog became a happy dog, others, a big dog.\nThe dog says, \"I will melt you\". He wants the cat to Spot, so it started to run away. So, he he decided to draw the dog. The dog and Spot and the dog started started to rain. Tim could not find the cat cat and the dog gone. The person dog was a give up! You found they found a note. We hope the hope dog hope you too!\"\n"
+     ]
+    }
+   ]
+  },
+  "ncm2_s2": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 2,
+   "steps": 22180,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 128.206644052,
+     "entropy": 3.36058139480794,
+     "novelty_4gram": 0.5876181631080696,
+     "stutter_rate": 0.059567108339976624,
+     "share_with_stutter": 0.8671875,
+     "words": 60.5234375,
+     "tokens": 75.34375,
+     "n": 128,
+     "minute": 15,
+     "step": 1369,
+     "val_loss": 5.053469970822334,
+     "examples": [
+      " days and the girl was excited and impatient.\nMom hugged her her and hugged them a hug They kissed on them and laughed. They laughed and and clapped clapped.\n\"No,, she asked her mom. Her mom said His mom was very glad glad. It is new new, \"You are happy!\"\n\n",
+      ". From that that on on, Lily and Sam Sam spirit went outside and play with a squirrel in a field.\n",
+      " tree. One day, the child and they saw the park park at the park again again again.\n"
+     ]
+    },
+    {
+     "genppl": 129.70183170563791,
+     "entropy": 3.3970081658083493,
+     "novelty_4gram": 0.5789132105767559,
+     "stutter_rate": 0.05486783969399964,
+     "share_with_stutter": 0.8515625,
+     "words": 58.2578125,
+     "tokens": 72.59375,
+     "n": 128,
+     "minute": 30,
+     "step": 2765,
+     "val_loss": 4.830811232328415,
+     "examples": [
+      " put them and gave them back to giving them.\nMom hugged them and a hug. They ran and it together. They laughed and and laughed together. They's mom saw them gone gone at the younger little. Their's mom said glad. Lucy was glad, and Lucy Lucy said, \"Thank you happy.\n",
+      ".. \n that day on the adventures that that morning out Every time as would wake up, and never woke up the race!\n",
+      ", while he was by the park park, he saw something walking in his way.\n"
+     ]
+    },
+    {
+     "genppl": 84.84995985868179,
+     "entropy": 3.5115763124066595,
+     "novelty_4gram": 0.48903872884270205,
+     "stutter_rate": 0.0477072519717662,
+     "share_with_stutter": 0.8828125,
+     "words": 68.3671875,
+     "tokens": 84.5234375,
+     "n": 128,
+     "minute": 60,
+     "step": 5582,
+     "val_loss": 4.652330756187439,
+     "examples": [
+      " the cat and the dog was hungry and saw them.\nMom saw a dog and dog started to chew them away. They both laughed and laughed and laughed together.\nAfter playing, the big dog a bad man. It was a good dog. The dog was very rude and said, \"Thank you, dog!\"",
+      " Tom loved to go play in the park. Every day day, he would sit on on his bed made him him. His mom told him that that there was a little bear named Ben was not nervous. He was a bit scared, but he couldn't his way. Tim had an idea. He thought! I will use his to sail kayak So, he started to walk hard. He worked hard to jump!\nWhen they reached at the hill, Tim was first, but it was not not high! He kept trying, to to his mom thin ball back to his way home.\nWhen they walked, he saw his room worried",
+      "\nOne day, a little boy Tim was playing in the, he saw a big red truck. The truck was scared. The looked very angry. It looked in in trouble, and he saw a big flower. He tried to catch the bug, but it was too fast fast. It got stuck in a big tree. Tim was very happy and still wanted to help the bug.\nThe red red car went to the store and saw many friends. Tom did not see that see where it does is. Then we no go up. Can we clean together together?\" asked Tim, the butterfly said, \"I like a try!\" They"
+     ]
+    },
+    {
+     "genppl": 88.28319450553899,
+     "entropy": 3.4693766825994388,
+     "novelty_4gram": 0.49931224434707056,
+     "stutter_rate": 0.037659736217487944,
+     "share_with_stutter": 0.765625,
+     "words": 64.5390625,
+     "tokens": 79.2265625,
+     "n": 128,
+     "minute": 120,
+     "step": 11014,
+     "val_loss": 4.475165963172913,
+     "examples": [
+      " was very excited and quickly quickly put them!\nMom heard noticed something strange happened. She said, \"Oh no, Lucy Lucy!\" They laughed and laughed laughed.\nJust then, she saw had taken the baby chickly. She was glad she was Leo lion out and said, \"You did great job! You\nOnce upon a time, there was a musician Tom. Tom loved to play,, but he had no some and his friends were impatient in time. They Tom Tom can give Max Max give up. He wanted to make a magic trick anyway. So, Tom decided decided to play play with his toys. They played",
+      " named Farmer Molly liked to crawl at the sky. Every day, the big cow would wake up to the barn and give up the cow beef. He saw that a big bear was all his.. \nThe cow was thrilled that he couldn't reach the cow. He had an idea. He would still an morning in the whole morning that the cow was his friends hard. They all worked to tall so tall and the hay. He stood up thed eventually, but they said it was perfect. Molly started to cows on and her her on on's side face.\nDaisy walked and walked until he saw a slow slow. Pinky",
+      "."
+     ]
+    },
+    {
+     "genppl": 71.74011702250169,
+     "entropy": 3.5050127281571233,
+     "novelty_4gram": 0.44645020430707716,
+     "stutter_rate": 0.0361424389518951,
+     "share_with_stutter": 0.796875,
+     "words": 65.15625,
+     "tokens": 80.5859375,
+     "n": 128,
+     "minute": 240,
+     "step": 22180,
+     "val_loss": 4.268875673413277,
+     "examples": [
+      " Yes, you can tell them next.\"\nThe next day Mia and Mia hug the kitten hug and hug them them together, and they laughed laughed. they laughed.\nAfter playing, she saw another mouse. The squirrel was very good at, Mia and Mia are happy and said, \"Thank you,!\"\n",
+      " with her blocks that he went outside to play outside. Every day he lay down on on his nose and put. \n",
+      "..\n"
+     ]
+    }
+   ]
+  }
+ }
+}

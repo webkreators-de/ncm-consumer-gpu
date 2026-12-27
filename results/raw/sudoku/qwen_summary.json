@@ -1,0 +1,103 @@
+{
+ "model": "qwen3:8b via Ollama, temperature 0",
+ "arms": {
+  "s3": "no tool",
+  "s3d": "no tool, thinking on (12k budget)",
+  "s4": "solve(grid) tool"
+ },
+ "results": {
+  "s3_F_leicht": {
+   "n": 100,
+   "solved_%": 0.0,
+   "valid_grid_%": 0.0,
+   "cells_correct_%": 53.333333333333336,
+   "median_s": 62.1,
+   "status_counts": {
+    "ok": 46,
+    "vorgabe_veraendert": 54
+   },
+   "tool_called_%": 0.0,
+   "grid_passed_correctly_%": 0.0
+  },
+  "s3_F_mittel": {
+   "n": 100,
+   "solved_%": 0.0,
+   "valid_grid_%": 0.0,
+   "cells_correct_%": 47.46913580246914,
+   "median_s": 62.2,
+   "status_counts": {
+    "ok": 44,
+    "vorgabe_veraendert": 56
+   },
+   "tool_called_%": 0.0,
+   "grid_passed_correctly_%": 0.0
+  },
+  "s3_F_schwer": {
+   "n": 100,
+   "solved_%": 0.0,
+   "valid_grid_%": 0.0,
+   "cells_correct_%": 42.098765432098766,
+   "median_s": 49.45,
+   "status_counts": {
+    "ok": 40,
+    "vorgabe_veraendert": 60
+   },
+   "tool_called_%": 0.0,
+   "grid_passed_correctly_%": 0.0
+  },
+  "s3d_F_schwer": {
+   "n": 100,
+   "solved_%": 0.0,
+   "valid_grid_%": 0.0,
+   "cells_correct_%": 0.0,
+   "median_s": 315.4,
+   "status_counts": {
+    "laenge": 100
+   },
+   "tool_called_%": 0.0,
+   "grid_passed_correctly_%": 0.0
+  },
+  "s4_F_leicht": {
+   "n": 100,
+   "solved_%": 58.0,
+   "valid_grid_%": 58.0,
+   "cells_correct_%": 62.716049382716044,
+   "median_s": 6.4,
+   "status_counts": {
+    "laenge": 16,
+    "ok": 59,
+    "vorgabe_veraendert": 25
+   },
+   "tool_called_%": 99.0,
+   "grid_passed_correctly_%": 57.0
+  },
+  "s4_F_mittel": {
+   "n": 100,
+   "solved_%": 36.0,
+   "valid_grid_%": 36.0,
+   "cells_correct_%": 44.148148148148145,
+   "median_s": 7.25,
+   "status_counts": {
+    "laenge": 25,
+    "ok": 39,
+    "vorgabe_veraendert": 36
+   },
+   "tool_called_%": 96.0,
+   "grid_passed_correctly_%": 35.0
+  },
+  "s4_F_schwer": {
+   "n": 100,
+   "solved_%": 22.0,
+   "valid_grid_%": 24.0,
+   "cells_correct_%": 30.234567901234566,
+   "median_s": 7.7,
+   "status_counts": {
+    "laenge": 33,
+    "ok": 23,
+    "vorgabe_veraendert": 44
+   },
+   "tool_called_%": 95.0,
+   "grid_passed_correctly_%": 22.0
+  }
+ }
+}

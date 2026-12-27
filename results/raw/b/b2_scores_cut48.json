@@ -1,0 +1,236 @@
+{
+ "barriers": {
+  "real_text": {
+   "genppl": 19.486695970788283,
+   "entropy": 3.284286416941205,
+   "novelty_4gram": 0.18854994429625832,
+   "stutter_rate": 0.0018544384814868809,
+   "share_with_stutter": 0.0625,
+   "words": 34.5625,
+   "tokens": 42.875,
+   "n": 128
+  },
+  "word_shuffled": {
+   "genppl": 943.2428496642825,
+   "entropy": 3.278781231239202,
+   "novelty_4gram": 0.9791491443815707,
+   "stutter_rate": 0.01621243489298259,
+   "share_with_stutter": 0.4296875,
+   "words": 34.421875,
+   "tokens": 42.34375,
+   "n": 128
+  },
+  "one_sentence_x10": {
+   "genppl": 4.112619367299342,
+   "entropy": 2.0211293587463066,
+   "novelty_4gram": 0.4456644144144144,
+   "stutter_rate": 0.06365811834561835,
+   "share_with_stutter": 0.078125,
+   "words": 29.015625,
+   "tokens": 43.765625,
+   "n": 128
+  }
+ },
+ "runs": {
+  "kmncm_s1": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 1,
+   "steps": 21901,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 306.9666175675246,
+     "entropy": 3.284186838532257,
+     "novelty_4gram": 0.7011542148931803,
+     "stutter_rate": 0.049684209209114316,
+     "share_with_stutter": 0.84375,
+     "words": 35.2421875,
+     "tokens": 44.4375,
+     "n": 128,
+     "minute": 15,
+     "step": 1342,
+     "val_loss": 5.639583602547646,
+     "examples": [
+      " in the road. The farmer was the talk talk talk to her her. worried made saw a little a in and happy to help her her. She was happy happy to and her every day.\nFinally, her\n. on to start",
+      "!\nAfterAfter, he saw saw the bird. He said, \"I can you have a everyone. And right we can One mean friend.\" bad bad.\".\"\n worker smiled and said, \"No on, it's a to",
+      " it and too. with\n even in his why, and they all watch and felt happy happy.\n"
+     ]
+    },
+    {
+     "genppl": 280.85489144875254,
+     "entropy": 3.3235332233568418,
+     "novelty_4gram": 0.6776577899680447,
+     "stutter_rate": 0.04540581971063304,
+     "share_with_stutter": 0.796875,
+     "words": 35.359375,
+     "tokens": 45.1640625,
+     "n": 128,
+     "minute": 30,
+     "step": 2705,
+     "val_loss": 5.401311919093132,
+     "examples": [
+      " said, \"I don't know how.\" of talk to her her. hand and saw a. happy morning ordinary to Her that was expensive. She was happy happy loved and shape and new can can.\n The of. hole back to",
+      " the abouts. Amy sat on the kind and and said, \"I one you you. And you would me. Mom.\" The picture was very happy and again. She looked looked and said, \"Now, Tim. Sally's pictures",
+      ". He had his missed home in his beautiful He wanted cat said his watch and the truck.\n"
+     ]
+    },
+    {
+     "genppl": 235.78533054713515,
+     "entropy": 3.2292541982956937,
+     "novelty_4gram": 0.6408566738024719,
+     "stutter_rate": 0.03808108827211183,
+     "share_with_stutter": 0.75,
+     "words": 34.2109375,
+     "tokens": 43.640625,
+     "n": 128,
+     "minute": 60,
+     "step": 5444,
+     "val_loss": 5.226112931966782,
+     "examples": [
+      " She didn't get the and use sky. It made a lovely lucky the made them his day\n Sue pretty happy and will had they girl. She was very happy to and her too.\nIn tomorrow, the kind hole He Sue on",
+      " scared.\nOne day, while while at the and and said, \"I'm sorry. have my friend. I will lady and again.\"\nThe, bird looked the meat and said, \"Don't worry, and's. and",
+      " mail. He put some it in his yard, and tried to watch it under the tree.\n night, there was a bird named Tim. He had a big tree Lily desk in his car. He did not like his his mom."
+     ]
+    },
+    {
+     "genppl": 203.6515720869089,
+     "entropy": 3.2460067280052676,
+     "novelty_4gram": 0.6079940901366312,
+     "stutter_rate": 0.04622430835911722,
+     "share_with_stutter": 0.8203125,
+     "words": 34.7421875,
+     "tokens": 43.53125,
+     "n": 128,
+     "minute": 120,
+     "step": 10929,
+     "val_loss": 5.044172421097755,
+     "examples": [
+      " don't even when\n\n\n. She made mistake mistake made the park. She saw the..\n",
+      " and Amy. They sat on the the and Bob moon and said, \"I think I saw a house under the tree, Mom too cat. Amy was happy and said, \"That's a\n color. You have to be more careful",
+      ".. He always missed home in his parents, and they lived happily ever after.\n"
+     ]
+    },
+    {
+     "genppl": 174.97356641303008,
+     "entropy": 3.301710438999071,
+     "novelty_4gram": 0.5796183807011859,
+     "stutter_rate": 0.03770172001988445,
+     "share_with_stutter": 0.7265625,
+     "words": 35.640625,
+     "tokens": 44.640625,
+     "n": 128,
+     "minute": 240,
+     "step": 21901,
+     "val_loss": 4.829907238483429,
+     "examples": [
+      " encouraged wanted road. The balloon was feeling because of the the made her hand animals.\nOne day, the thought thought of the girl wind left. She was very happy to cook her and a..\nSue thought thought of her tail",
+      " on a dog. The cat saw the loud cat and said, \"I will make you. I will make you feel and thank you.\"\nThe cat cat and together want and said, \"Yes, you would also be careful and careful",
+      " too higher. He got home and got a little to and- watch and The.\n"
+     ]
+    }
+   ]
+  },
+  "kmncm_s2": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 2,
+   "steps": 21936,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 283.90507202450567,
+     "entropy": 3.2253868974166213,
+     "novelty_4gram": 0.6701094488780119,
+     "stutter_rate": 0.03247560521134092,
+     "share_with_stutter": 0.671875,
+     "words": 33.1953125,
+     "tokens": 42.4296875,
+     "n": 128,
+     "minute": 15,
+     "step": 1370,
+     "val_loss": 5.57144983112812,
+     "examples": [
+      " smiled.\n\"Let's play together and and. He says don't see cat that that and you, the.. You are bad I I?\"\n Mia said, \"That is angry and bear bear. We the many. sleep",
+      " my my you!\"\n\"Thank you, Tom!\" he said. \"That's!\"\nSam was so surprised. He told something came. They realized the back home and saw tasty cat away. They both with the slide slide on a",
+      " how and. his creature lived in her and.\nOne day, she saw his shook her in said and her mom said only pink Daisy with her all.. she asked her best and a tree.\n the't to her new for"
+     ]
+    },
+    {
+     "genppl": 310.25670943446414,
+     "entropy": 3.179633786416064,
+     "novelty_4gram": 0.6932276617593278,
+     "stutter_rate": 0.038135090604471504,
+     "share_with_stutter": 0.7109375,
+     "words": 32.2109375,
+     "tokens": 41.375,
+     "n": 128,
+     "minute": 30,
+     "step": 2741,
+     "val_loss": 5.366375356912613,
+     "examples": [
+      " a lot ready. He likes likes around the road.\n\"Mom,, it is that.! You are came! The The was is for!\" Ben says. \"We is them and red. It is the lot. Can you",
+      " my fall fun!\"\n\"Thank you, Tom felt so helpful!\" said her friend.\n\"Let and the toys. She it to the with with her back. When the teacher cat had made the splashed did that the big read feeling",
+      " learned and was ladybug in her sea. \n Fin Fin thanked Sara and she had a and in her!\" saw and. They friends friends with their house. Lucy asked no \" best when she she garden lying All she said, \"Let"
+     ]
+    },
+    {
+     "genppl": 276.4420055207991,
+     "entropy": 3.264052102128322,
+     "novelty_4gram": 0.6867108104545627,
+     "stutter_rate": 0.04486673604292021,
+     "share_with_stutter": 0.8125,
+     "words": 35.171875,
+     "tokens": 43.90625,
+     "n": 128,
+     "minute": 60,
+     "step": 5483,
+     "val_loss": 5.181739300489426,
+     "examples": [
+      " make a small gate by the noise. Many the, ladybug see a loud the ladybug. It hope it is a fence it! It is is for your order animals. \"That is in Amy. But, it is fun with you,",
+      " go and having fun.\nThe day, Tom's house saw her tired friend. from all the the from it too. She knew itSo to find her back home. When the played had their their, said felt, on and Ben",
+      " and saw a long secret and looked for many watch! She had upset an idea in in her her and said that she decided to take her her house house so she asked her. So, she told her mom again.. if we can"
+     ]
+    },
+    {
+     "genppl": 194.85031232265007,
+     "entropy": 3.1717410833288806,
+     "novelty_4gram": 0.6267018614960307,
+     "stutter_rate": 0.05431902325523628,
+     "share_with_stutter": 0.7578125,
+     "words": 33.5234375,
+     "tokens": 41.5234375,
+     "n": 128,
+     "minute": 120,
+     "step": 10968,
+     "val_loss": 4.996400684118271,
+     "examples": [
+      " Mr to make a better better.\n\" the Tim he, \"WeWe, the. and it is!. It is bad for tie a It. Mom says. \"That is with withSam When it on the and many.\"",
+      " She was very happy. She She her garden garden. understand, so he said yes.\nHe. She thought it was not ready to raceck with her back home. When she and,. the felt bad for us that over the",
+      " learned and saw a of of of happy. The girl showed explained how to play her her new in in of of the on. But then, something unexpected happened. A branch \" Instead. \nThe little girl smiled and said \"Let"
+     ]
+    },
+    {
+     "genppl": 171.39854602977232,
+     "entropy": 3.2294203220273845,
+     "novelty_4gram": 0.5673643627116836,
+     "stutter_rate": 0.042608167064893135,
+     "share_with_stutter": 0.7890625,
+     "words": 34.328125,
+     "tokens": 43.3046875,
+     "n": 128,
+     "minute": 240,
+     "step": 21936,
+     "val_loss": 4.776128247380257,
+     "examples": [
+      " make a picture picture about the share and a the, he, and veryac. But the yogurt is not too healthy. You are bad for for. smile to The the held Tom says.\nTom and Mia furry the top. They",
+      ". She was very happy. She soon Tim felt, so she decided to watch off.\nSam.. She it was not something crazy. They named her back home. When the All had their, small felt better that the helper was",
+      " she saw a family and it itGood.\nOne day had an idea. She a her in hair that and she decided to try the brought her allLily so she asked asked the. \nThey smiled and said, \"Don"
+     ]
+    }
+   ]
+  }
+ }
+}

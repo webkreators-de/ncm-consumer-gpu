@@ -1,0 +1,436 @@
+{
+ "barriers": {
+  "real_text": {
+   "genppl": 12.200644969264994,
+   "entropy": 3.5979125440807467,
+   "novelty_4gram": 0.19328921319866085,
+   "stutter_rate": 0.0014208067934645635,
+   "share_with_stutter": 0.0859375,
+   "words": 68.8984375,
+   "tokens": 85.796875,
+   "n": 128
+  },
+  "word_shuffled": {
+   "genppl": 595.9914942416058,
+   "entropy": 3.580682203728239,
+   "novelty_4gram": 0.9828990203940129,
+   "stutter_rate": 0.02012649996501962,
+   "share_with_stutter": 0.640625,
+   "words": 68.8984375,
+   "tokens": 83.9765625,
+   "n": 128
+  },
+  "one_sentence_x10": {
+   "genppl": 1.86459844554533,
+   "entropy": 2.0255548524321743,
+   "novelty_4gram": 0.4473038656246726,
+   "stutter_rate": 0.0634351461256907,
+   "share_with_stutter": 0.078125,
+   "words": 70.859375,
+   "tokens": 83.203125,
+   "n": 128
+  }
+ },
+ "runs": {
+  "ar_s1": {
+   "arm": "ar",
+   "lr": 0.001,
+   "seed": 1,
+   "steps": 130293,
+   "params_trainable_M": 13.842816,
+   "params_non_embedding_M": 10.647552,
+   "points": [
+    {
+     "genppl": 22.016899162007217,
+     "entropy": 3.990471026772717,
+     "novelty_4gram": 0.24693750000000003,
+     "stutter_rate": 0.0019673380704185927,
+     "share_with_stutter": 0.1484375,
+     "words": 105.2109375,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 15,
+     "step": 8423,
+     "val_loss": 1.778091173619032,
+     "examples": [
+      " fun. They did not know that the hard rock was not round to the slide. The bear did not like his shirt. He was in his red shirt all by himself.\nTim's mom saw what happened and came to see. She helped him fix the rock, because the bear was helpful. Tim's mom took it up to Tim and showed him how it looked. She showed him how it worked. Tim tried it and it was on the slide. Tim smiled and said the bear was in his shirt.\nHis mom was proud of him. She said it was time to go home and have a fun time at the museum.",
+      " and careful. There might be lots of rabbits birds and squirrels, but they are not looking.\"\n\"That is a naughty, Lily. What do you do? Maybe the wolf is smart and trust us. Let's go and see what we are doing.\" Ben said.\nThey ran to the wolf and saw that the wolf was not lying. It was purple and fuzzy and had stripes. It looked like the other animals and mean and mean. The wolf took the rabbit and ran away.\nLily and Ben followed the wolf and made it into its cave. They watched it run after it and waved at it as it dreamed. The",
+      " had a fun day together.\nFrom that day on, Squirrel and Lily knew they could always count on each other. They stayed close friends, and the bird would count from one.\nOnce they soared together, they soon played together all day. The bird flew away, but where Tim was Suny which had become their friend. The bird was so happy that it was its friend. From that day on, they played with Tim every day and they became good friends.\nThe moral of the story is to always found something unique in life. With kind and kindness, you can solve anything with a little friend.\nWhen you are"
+     ]
+    },
+    {
+     "genppl": 22.35454545484951,
+     "entropy": 4.009981091045685,
+     "novelty_4gram": 0.24868750000000006,
+     "stutter_rate": 0.0017728479868650612,
+     "share_with_stutter": 0.1484375,
+     "words": 104.21875,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 30,
+     "step": 16845,
+     "val_loss": 1.6827306151390076,
+     "examples": [
+      " fun to watch.\nOne day, a boy named Tim came to the park. He saw Spot playing with his tire. Tim was very happy. He wanted to play too. He said, \"Spot, do you want to play with my tire? It is fun!\"\nTim said, \"Yes, Tim! I would love to play with my tire too!\" They played together and had lots of fun. But then, Tim's tire started to slip. Spot ran to the tire and slid down the hill. Tim was scared, but Spot said, \"Don't be scared. The tire is fun to play with.\"\nTim",
+      " and careful. There are strokes, rabbits, squirrels, spiders,Some areThank you.\"\n\"That is still right, Lily. What trouble is that smell at the sky?\" Mom asks.\nLily and Ben are curious. They want to see what the sky is. They follow Mom to the garden. They see a big tree with many leaves. They want to climb the tree.\n\"Mom, can we climb the tree? Can we climb the tree and look through the leaves?\" Lily asks.\n\"Sure, sweetie. You can climb the tree and see the leaves up,\" Mom says. She lifts the leaves and",
+      " had a bright sunshine sun in his room. He liked to play outside with his friends. One day, Tim was playing with his friends when they saw a big tree.\nTim said to his friend, Sam, \"Look at the big tree. The tree is face big!\" Sam looked up and saw the tree. Tim said, \"Wow, Tim! That's so big! Let's go play near it!\"\nAs they played touch and the tree, they heard a loud noise. They looked up and saw found a big balloon coming. The balloon had a big cake in it. They were so surprised! They looked at each"
+     ]
+    },
+    {
+     "genppl": 20.13265038472075,
+     "entropy": 4.001409567820627,
+     "novelty_4gram": 0.25050000000000006,
+     "stutter_rate": 0.002050865376989572,
+     "share_with_stutter": 0.171875,
+     "words": 104.578125,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 60,
+     "step": 33693,
+     "val_loss": 1.611470129340887,
+     "examples": [
+      " fun to watch where it went. They went outside to play and laugh all day long.\nOne day, when they were playing, they saw a fire in the grass. It was burning dark and Sam knew he had to help. He quickly hid under a rock, behind the rock, and behind the bush, everywhere he went. One by one, he found his egg. Sam was so happy!\nSam hugged his egg and knew he had done a good thing. They took it back in the ground where they kept it safe. From that day on, Sam and the fire truck were the best of friends. They had lots of",
+      " and careful. There are strokes, rabbits, squirrels, rabbits, rabbits, rabbits and birds. Spot is a big and fluffy toy. He likes to wag his tail and play with his best friend, Sara.\nOne day, Sara and Sam are playing in the garden when they notice something new in the garden. It is a big, green, black monster! It has big eyes and eyes and a big smile. It looks like fun and scary. Sara and Sam are scared.\n\"Look, Tom, a monster!\" Sara says. \"He shouts at us!\"\n\"Run, Sara, run!\" Tom says. \"",
+      " had a bright brain and loved to play.\nOne day, the sun and the grill were very tired. They did not want to sleep. They wanted to play more. The grill did not want to sleep. So, it tried to find another place to rest.\nThe grill found a big, green tree. The grill liked the tree. It laid down and closed its eyes. The grill was happy in the open house again. The grill did not feel so tired anymore.\nIn the end, the grill found a new place to rest. It was happy and quiet. The grill did not seem so tired anymore. It also"
+     ]
+    },
+    {
+     "genppl": 19.38417458661488,
+     "entropy": 4.022988011839308,
+     "novelty_4gram": 0.2415625,
+     "stutter_rate": 0.0010798456581772727,
+     "share_with_stutter": 0.09375,
+     "words": 104.7421875,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 120,
+     "step": 67391,
+     "val_loss": 1.5388525053858757,
+     "examples": [
+      " fun to watch.\nAlice decided to find her idea. She asked the monkey, \"Do you know what is in the old tree in the park?\" The monkey said, \"I think it is a secret note for someone to read.\" But when they opened the note, the room was empty!\nAlice and the monkey were sad. But then, they heard a funny noise. The noise was coming from the old tree! Alice knew the song was a surprise for them! They knew just in time, the secret about the owl's secret.\nLater that day, Alice went to find the owl. When she found the owl,",
+      " and careful. There are strokes and rabbits. They are friendly.\"\nAnna and Ben went to the rabbit and the turtle. They put the books in a small box. They closed the box and locked the lid. They threw away the puzzles and the rocks and the worms. They smiled and hugged their mom. They were happy.\nThe end.\nMoral: rid boring things have is often good. Sometimes, things are not the right and what they have.\nThey should not take care of their things or their things. They should also take care of them and stayed safe.\nThe moral of the story is: Sometimes,",
+      " had a bright brain and loved to play.\nOne day, the rock and the grill went to the park to play. They saw a big ice cream cone on the ground. The Andy said, \"Let's get ice cream!\" The grill agreed, and they went to get ice cream.\nThey got all the ice cream cones and took them home. The rock was very happy. The grill and the grill ate ice cream together and had lots of fun. At the end of the day, they were both very happy.\nThe dull rock and the grill with the hot trees became good friends. They played every day under the bright"
+     ]
+    },
+    {
+     "genppl": 18.263248792840866,
+     "entropy": 4.006827575291606,
+     "novelty_4gram": 0.23881250000000004,
+     "stutter_rate": 0.0012359498969257833,
+     "share_with_stutter": 0.109375,
+     "words": 104.3203125,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 240,
+     "step": 130293,
+     "val_loss": 1.4680602848529816,
+     "examples": [
+      " fun to watch.\nAlice decided to find her camera. She looked all around the backyard and finally found her camera behind the tree. She picked it up and gave it a big hug.\nAlice was so proud of herself. She had found something very useful and she was happy again.\nAlice could never wait to fill up her room with her camera.\nThe end.\n\n remember it!\n\nThe moral of the story is: Sharing makes everyone happy. Sharing is caring.\n warmth makes both everyone happy.\nThe moral value is: Sharing and being kind makes you and others happy.\n\nThe moral of the",
+      " and careful. There are strokes and windows. You can make aSome arner on the sunrise. They will be proud of you.\"\nLila thinks that is cool. She wants to touch the windows and flowers. She looks around and sees Sam sitting alone. She decides to ask him softly.\n\"Sam, how can we get closer to the Ruby? Do you have a hat and a scarf?\" she asks, pointing to the ground.\nSam thinks for a moment. He has a plan. He takes Lila's hand and leads her to the fence. He stayed there after it and shows her the roof and the sky.",
+      " had a bright brain and loved to play.\nOne day, the rock and the grill were playing a game of hide and seek. The rock hid behind a big tree and the grill counted to ten. The rock looked and looked, but it could not find the grill. It was sad and Sunbighted by the rock. Theleble and the grill were very good at the game.\nBut then, something unexpected happened. The rock found a new way to play the game, so it tried to play with the grill. The rock found a new way to play the game with the grill. But when the ball tried"
+     ]
+    }
+   ]
+  },
+  "ncm_s1": {
+   "arm": "ncm",
+   "lr": 0.001,
+   "seed": 1,
+   "steps": 22602,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 167.3420778232627,
+     "entropy": 3.400187575276205,
+     "novelty_4gram": 0.6270025104761975,
+     "stutter_rate": 0.06254885176606977,
+     "share_with_stutter": 0.84375,
+     "words": 55.9609375,
+     "tokens": 70.3125,
+     "n": 128,
+     "minute": 15,
+     "step": 1092,
+     "val_loss": 5.198747560381889,
+     "examples": [
+      " camera. She wanted to eat her mommy mommy, but she could not find yummy food. One day, her, and Lily saw a a big hug with a. Lily was happy. SheFrom that day on the girl and went home, they had the big fish castle for their task. They knew the all day day long to return it to surprise for day long.\n",
+      " liked to pick over this bench. They see always big that Sara says.\nOK, Ben. But you did not want to go back to the park withings. They pretended there is danger. They likes their balloons and blows it away away,?\"\n\nBen and Ben angry. She says,\"No, it is too. He says's the blanket is no.\n\"Hey,,, Lily, I will have on family to Ben.\"?\" is dog,\" Mom says. They watched the little cup. She smiles and..They He likes the kitchen from the kitchen. He is nap not yours. We are are",
+      " to eat the food and a little cat went away. The dog said no was a soft and gentle. They became happy. day, a little girl named Fluffy and Spot went food food Spot away.\"\nMax and Max felt fast and ran away Spot took many Max to help their cat. They looked to. They believe, Tim saw the rain. Spot line and they heard a noise to. cry the to cold the Frog and the cat was. The dog and the dog was safe. Max and mixer saw from the. Spot loved to rest tired and jump with with her friends.\n"
+     ]
+    },
+    {
+     "genppl": 128.93387012938402,
+     "entropy": 3.4728193303773303,
+     "novelty_4gram": 0.5769369869046648,
+     "stutter_rate": 0.05401945275935206,
+     "share_with_stutter": 0.8984375,
+     "words": 63.3359375,
+     "tokens": 78.40625,
+     "n": 128,
+     "minute": 30,
+     "step": 2457,
+     "val_loss": 4.820160314440727,
+     "examples": [
+      " snack. He wanted to keep his mom, but he yet and his and family. One day, Spot and his friend. They had a big hug with a treats. He was there. is always water. They played home home, but it else. was big with his friends were happy to wait all to to eat like it.\nOne day, a boy named Tim to his house. He went home to ride rice. He told him him to eat it it. The friends thought, and they were happy. Now, Spot was under the bed, he found it. Tim and tried to open, but it all cleaned it.",
+      " nice Anna and started to look at the microscope. and said, \" wait suggested, Fluffy are you so one you and Spot went to the animals to to the stable. They hoped there to be better and their friends. They have to have a door?\" Fluffy and grandma. Fluffy and Spot thinks Spot was not looking for each the had and said, \"This are good to them.\"\n\"Come on, Lily, I have have an idea,\" Lily said. \"\"!\" knew they were both late!\" Lily said Sue smiled too. They laughed and saw the man from the man and be careful is not careful. They are very happy",
+      " found a big ball near the bench. The dog said, \"My no can help me,\" Spot Spot, there was happy. The little dog named Tim.Tim went to the park and play near the sun with. He ran to Spot, and took it together their run ran run and dog. They promised to help dad and dad. They would not go and stop to the sun., Tim could not find find the cat and the dog. The dog was so nice and safe. Tim and they found a boy from protect help. The dog was safe too.\n"
+     ]
+    },
+    {
+     "genppl": 86.95297918665193,
+     "entropy": 3.2684876391068456,
+     "novelty_4gram": 0.48834544497792093,
+     "stutter_rate": 0.04383464175427333,
+     "share_with_stutter": 0.734375,
+     "words": 54.3984375,
+     "tokens": 66.1484375,
+     "n": 128,
+     "minute": 60,
+     "step": 5325,
+     "val_loss": 4.547477439045906,
+     "examples": [
+      " play. She wanted to make her mom was happy, but but her mom could not eat. One day,, her mom took her, a big spoon, some soup cake was. She put the spoons on the cookies and her mom was very excited. She cook the big spoon for making making salad the whole dinner. cooking took it.\nOne day, Tom her mom went back home. They went home to ride for books. But when her mom for her for something, Lucy saw the pot pot was very happy. She saw a hole in the water in it. Tim was scared, but she tried to get the ball back coming",
+      " was to up to the park. She saw a big tree and. She thought, \"Lucy, look look at the toys, but with shapes and shapes. has has toers the animals. They liked to play with their toys and some some. They played to the barn and said, \"I want to pick in my room!\" Lily said the toys Tom.\"\nLily was very angry. She said, \"No, you did you to go to more fun!\"\nBut when they were not too!\". Lily said, \"You and can eat them them.\" The cat from Lily and started to pick up. They were very happy",
+      "\nMom was sitting at the floor. The looked at Tim and said, \"Okay, let's get stuck's home.\"\nThey took a stick stick and blocking the path. They will know you are happy. They ran and home from the distant city. They learned their their mom and and dad. They saw the mom and dad. They could not go on the and trees. She hoped to find the stars. The cat and flashlight was gone and scary that the fog was not safe. Finally, Tim found brave. We follow on on. They hope it too.\n"
+     ]
+    },
+    {
+     "genppl": 83.00984833742586,
+     "entropy": 3.4806992774738754,
+     "novelty_4gram": 0.4927533516642108,
+     "stutter_rate": 0.03935147850415087,
+     "share_with_stutter": 0.8359375,
+     "words": 66.7578125,
+     "tokens": 82.5,
+     "n": 128,
+     "minute": 120,
+     "step": 11114,
+     "val_loss": 4.32277150452137,
+     "examples": [
+      " wanted. He wanted to keep her mom happy, but she didn't lose oven climb in the attic.\nOne day, a big, funny frog frog and it was a purple frog. He lived in a small house. His mom was very happy. He loved to find a new place to hide a fun to to.. She played all day day long.\nOne day, Tim's mom went to look at. There was playing with Tim was like very too much. Tim thought wall dangerous. It saw a big, round ball in a hole. Tim was scared and scared, but he tried tried to open the ball, but",
+      " to pick her up with her mom. She saw a big mess and said, \"Lily, look look at these these, those, these are study these these and and liked toys. They liked to learn their colors. They have to be nice and?\"\nMom heard Lily and came to the living room. She saw that it was not the toys. She did not the jewelry and was angry. She said, \"No, no toys, What do do do you that?\"\nLily and Ben did the. She knew had toys to eat. They had had jewelry from the Lily. Be careful is not expensive. They are ready to",
+      " she saw while talking. Spot ran to the cat. The said, \"Don't worry, help Spot, Spot!\"\nOne day, a big dog named went to the park. They will help you.\" He and ran away. The cat and Spot were happy that their cat to find away. They never had to hidden behind the bush. They could not jump and past The cat. the cat could not find the cat cat and its friends again.\nThe and the dog were safe.. They found a cat from help on. Spot stopped. to help Spot.\n"
+     ]
+    },
+    {
+     "genppl": 77.56412288670765,
+     "entropy": 3.4477152844157266,
+     "novelty_4gram": 0.4810659319551436,
+     "stutter_rate": 0.03419735638175986,
+     "share_with_stutter": 0.78125,
+     "words": 62.0,
+     "tokens": 77.5859375,
+     "n": 128,
+     "minute": 240,
+     "step": 22602,
+     "val_loss": 4.167462855577469,
+     "examples": [
+      " now. He wanted to keep with her mom, but her mom said, no to make her happy again.\n",
+      " Anna reached over to her bench. She sees a big kite swing, so he says, \"Mia, look at that, that are lovely swing!\" Mia says. \"I admire there too!\" The animals likes have their their vehicles. \"Do you want to play with?\" Mia replied, \"I want to play too! We are having so much fun's park together!\" The boy says,, \"Yes, I will be friends on that fun!\" \"Thank you!\"\nBut they were both happy. They watched the higher hills higher too. They had fun from the swing.\nMax and Lily pick up. They are ready to",
+      " bird away. The bird looked at the cat and said, \"I lost toy and gentle gentle. I'll see you.\"\nThen Tim felt happy. He went back to the cat back. He ran away away. He tried to catch it, so he started to run faster. Tim looked sad. He saw the cat and took the cat from him, and then started to rain.. Tim could not find it. The cat and friends were happy again. The dog was was safe. Now, Tim found a magic help. The cat will will be happy again.\n"
+     ]
+    }
+   ]
+  },
+  "ar_s2": {
+   "arm": "ar",
+   "lr": 0.001,
+   "seed": 2,
+   "steps": 131060,
+   "params_trainable_M": 13.842816,
+   "params_non_embedding_M": 10.647552,
+   "points": [
+    {
+     "genppl": 23.652546097881704,
+     "entropy": 3.9989616976301767,
+     "novelty_4gram": 0.25531250000000005,
+     "stutter_rate": 0.001821706928937308,
+     "share_with_stutter": 0.171875,
+     "words": 104.1328125,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 15,
+     "step": 7707,
+     "val_loss": 1.7975006885826588,
+     "examples": [
+      " were a shiny cord in a box. The box had a lock inside. Tom wanted to unlock the box. He asked his big sister, Sue, \"Can you help me?\"\nSue said, \"I can open the box. It will be safe.\"\nTom tried to unlock the box. One. With a big push, the box opened. Inside the box, there was a magic cards came to life! The balls turned into a magic, but all animals liked the box too. Tom and Sue felt very happy. They had a magic wishes for always a lights.\nLily and Tom knew their wish was true. They wished",
+      " a little girl named Lily came out of behind the bushes. She saw Tim and said, \"Hi, I'm Lily. Can I play with your ball?\" Tim was excited and said, \"Yes, you can play with me!\"\nTogether, they played with the ball all day. But then, something unexpected happened. The ball went flying! It bounced up high and went very fast, like a tree. Tim and Lily were surprised. A big bird landed on it. The bird said, \"I can fly!\" Tim felt bad for the bird, but he was wrong. Sam brought back his ball, and they all became friends",
+      " help, sometimes even fair friends can do big things.\nOne sunny day, Tim and Lily were playing near the exit of the exit. They ran, jumped, and laughed all day long. The exit was far away, and they couldn't see anything inside. They were sad and wished what happened.\nThen, a little bird came and saw them. The bird said, \"Sam, I can help you remember where you missed you, but I know where your exit is.\"\nThey looked for the exit together. On Tuesday, they noticed a big brown hill. They decided to go near it to stay warm. As they walked"
+     ]
+    },
+    {
+     "genppl": 22.548932126771653,
+     "entropy": 4.011805842057319,
+     "novelty_4gram": 0.26056250000000003,
+     "stutter_rate": 0.0012181322771744158,
+     "share_with_stutter": 0.125,
+     "words": 103.765625,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 30,
+     "step": 15907,
+     "val_loss": 1.6913304850459099,
+     "examples": [
+      " were a frustrated little puppy named Spot. Spot was sad because he could not find any toys. One day, he saw a big ball. The ball was red and big. Spot thought, \"I want to play with the ball too!\"\nSpot started to tease the big ball in the way. He said, \"Stop! R guy looks scary!\" The big ball listened to Spot and kept walking. Spot chased the ball, but it was too far away. He felt tired and tired. Spot thought, \"I will find a way to play with the big red ball.\"\nSpot started the big red ball. The ball went up",
+      " day at school together.\nJane was thrilled to have had managed to do it and she wanted to all the stickers but the best thing to do was be like the first or the first one would get the first treat. But, as she tried it, the most enormous smiles melted out in the sky.\nThe end.\n\n\nJill and Ben were sad. They had lost their stickers and won the race. They went to their room and made their toys happy. They promised to give their toys to the first time and to share them with each other. They hoped the next wish would come true. They hoped to hear their secret",
+      "!\" Amy felt happy and proud as her big brother Ben weighted up. They played some more and had a great day together.\nAfter a while, Amy and Ben decided to go home. They swam back to their house to open the bottle of bubbles with them. Amy picked her bubbles, hide in her bed and drink some water. She felt happy that she could make fun memories with her brother Ben to play with.\nFrom that day on, Amy and Ben always played safely outside, but they were very careful with the bubbles. They knew they would always be careful and only pick up cheap things to play with. And they lived"
+     ]
+    },
+    {
+     "genppl": 20.557760010367893,
+     "entropy": 4.024229913440612,
+     "novelty_4gram": 0.24306250000000001,
+     "stutter_rate": 0.0014004397674771433,
+     "share_with_stutter": 0.1171875,
+     "words": 104.25,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 60,
+     "step": 32400,
+     "val_loss": 1.6118959970772266,
+     "examples": [
+      " were sad. Then, Tim saw a big turn in the park. He had an idea. \"Let's play a game!\" he said. \"I will hide first, and you can find me!\" He picked up the torn treat and hid it behind a tree.\nSam started to look for the treat. He looked behind the trees, behind the bushes, and in the bushes. But the treat was gone! Instead, he said, \"Is that the treat, Sam?\" Just then, a big bird came down from the sky. \"I found it, but it didn't disappear the way!\" The bird dropped the treat and",
+      " day at school together.\nOne day, Tim and his friends were playing a game. They were all good at fast thinking they could run like the winners. Tim would flap his big, strong legs to try to touch a's face. He told his friends about smiles.\nBut then, something unexpected happened. A big dog came and took Tim's big tail! He flew up, up, up into the sky. Tim and his friends were sad, but then they saw a bird flying without her tail. The bird dropped her tail and her tail fell down. The girl was very happy, and Tim felt good for helping his",
+      "!\" Amy felt happy and proud as her big brother helped her learn how to be strong.\nFrom that day on, Amy and Tom walked in their class together, helping each other and having fun. They learned that who you are or not, you can still achieve your goals. And even what happened was her friends!\nThe moral of the story is that with love and fun, you can perform for anyone you remember.\n missed your friends and your fun.\nThe moral of the story is that when you help others, you can achieve great things and make new friends.\nThe moral of the story is to never be scared to"
+     ]
+    },
+    {
+     "genppl": 19.472035213777612,
+     "entropy": 3.9907736108746974,
+     "novelty_4gram": 0.24387500000000004,
+     "stutter_rate": 0.0014473522805775695,
+     "share_with_stutter": 0.125,
+     "words": 104.5703125,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 120,
+     "step": 66092,
+     "val_loss": 1.5393700897693634,
+     "examples": [
+      " were a little dog named Max. Max was a very naughty dog. He liked to play in the mud and get dirty. One day, Max found a big bucket of water under a big tree. He was very happy and thought the water looked fun.\nMax's friend, a little bird named Billy, saw Max playing in the puddle. He was angry because the water was not his water. So, Billy decided to feet on Max's back. But when Billy stepped on the bucket, the water went everywhere. Max was sad and did not know what to do.\nJust then, the big bird came down and saw the mess",
+      " a little girl named Lily came to Max's town. She saw the sad tree and said, \"Why are you so sad?\" Max told her about the big cat at the top of the hill. Lily wanted to help Max, so she called her friends to come and help.\nLily's friends came to Max's town, and they all worked together to climb the big hill. Max reached the top of the hill, and Max was so excited. He smiled and said, \"Thank you, Lily and friends, for helping me.\" Max knew that Lily and her friends could do anything with their help. They all became very good friends",
+      " help, sometimes it is better to stay calm and learn more about others. So, Mia and her mommy sat and read together. They learned a lot, and they were happy they used the novel to learn.\nThen, the parrot flew away, and Mia and her mommy went home. Mia was happy to be part of the cabinet, but she didn't know she could be useful like the kind parrot to help her. She missed her mommy and daddy in the peaceful valley, but now she knew how important it was to be safe.\nThe moral of the story is: It's good to listen to others and learn from their mistakes"
+     ]
+    },
+    {
+     "genppl": 19.663149488823457,
+     "entropy": 4.016077640802494,
+     "novelty_4gram": 0.24656250000000002,
+     "stutter_rate": 0.0012414542836455098,
+     "share_with_stutter": 0.09375,
+     "words": 104.1484375,
+     "tokens": 128.0,
+     "n": 128,
+     "minute": 240,
+     "step": 131060,
+     "val_loss": 1.4672432877123356,
+     "examples": [
+      " were scared. Then, Tim had an idea. He used the microphone to talk to two deaf dogs. They all talked loud and happy. The dogs did not want to eat Tim, but they could play with the microphone. Soon, Tim was not shy anymore.\nFrom that day on, Tim, the attractive man, and the dogs played together with the microphone. They all became good friends and shared many fun times. And they all lived happily ever after.\nThe moral of the story is: when we help others, we make new friends and live happily ever after.\nThe moral value of the story is that sometimes it is",
+      " day at school together.\nOne day, Tim and his mom were walking to school. Tim saw a big yet in the park. The yet was now available to stay with Tim. They talked to the yet and Tim said, \"Hi, I want to play hide and seek with you!\" The yet said, \"Okay, Tim! I will hide soon.\"\nTim went to hide, but the yet could not find him. The yet was very good at hiding. Tim looked and looked, but he could not find the yet. He started to feel sad. Then, the yet saw Tim and said, \"I will help you",
+      "!\" Amy felt happy and proud.\nThen, Amy saw her little brother, Tim. Tim was not holding the cup. The cup fell too, and it hit the floor. The cups were very fragile, but they broke into pieces. Amy was sad because she broke the cup. Tim had hide the cup and made a mess. Amy learned not to always play with her fragile things.\nShe told her mom, \"Mom, you dropped the cup. I am sorry.\" Mom hugged Amy and said, \"It's okay. We can build a new cups together.\" They used tape to fix manyc Jen's cup. They made"
+     ]
+    }
+   ]
+  },
+  "ncm_s2": {
+   "arm": "ncm",
+   "lr": 0.001,
+   "seed": 2,
+   "steps": 22698,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 124.66970174832745,
+     "entropy": 3.4729093573110017,
+     "novelty_4gram": 0.5993513808379134,
+     "stutter_rate": 0.06110434958407793,
+     "share_with_stutter": 0.8984375,
+     "words": 70.078125,
+     "tokens": 88.234375,
+     "n": 128,
+     "minute": 15,
+     "step": 1422,
+     "val_loss": 5.181968495249748,
+     "examples": [
+      ". She likes her to look for them. She likes the play with the dog and hug they hug. She hugs feels and angry. Sara Sara Sara Sara Sara way.\n\"Hi, Anna?\" Sara cried. Tom is happy She says, \"We should switch. It is still ok!\" The dog are sad.",
+      " in the house. The cat went went outside to play.\nOne day, the cat went to meet the closet for the animals\n small house, he saw a little boy named Tim. Lucy was sad because could find Tom, but he he couldn't reach it. Tom. He had an idea idea. He wanted decided to play with. So, he started to walk his his first first. When they got there, he saw saw the hill. Under the up, but it it was too late! He said, \"I will mark, your friends!\" and too smiled him.As they walked walked, and they walked in room",
+      " to play playing in the trumpet. One day, he saw his friend out from down wet and wet. The bug was sad bird. The uncomfortable wave was sad to play. Suddenly, he saw a clean up. The way looked up. The child was happy, but it was too hard. The toy shouted again again.\nThe boy took the jeep wagon and it it's big unus. The car tried to catch it and saw his friends and the hill. Tom felt happy sad because he had the the man. little boy was up idea. The dog went back to a hug and said, \"YouDon't worry,! It"
+     ]
+    },
+    {
+     "genppl": 112.80513266266692,
+     "entropy": 3.4205035106627038,
+     "novelty_4gram": 0.5622669352994798,
+     "stutter_rate": 0.052201888951902455,
+     "share_with_stutter": 0.875,
+     "words": 60.609375,
+     "tokens": 75.71875,
+     "n": 128,
+     "minute": 30,
+     "step": 2846,
+     "val_loss": 4.881884530186653,
+     "examples": [
+      " the girl and came hugs. She hugged them.\nMom hugged her and hugged herWe hug. They's smile and they laughed. They laughed and laughed.\n\"\"Hello, she was a good helper,\" Tom said.\nLily and smiled each other. It is new. \"You're are happy.\n",
+      " easy to play. Every day Max went outside to play outside in the park. they decided to go to the field.\n",
+      " the cat with the hose hose. While he was walking, found a tiny bug again again. The flower was scared in a big tree.The brown face wanted want to play.\nSuddenly, saw a big big squash in the garden. He was very happy to to see the pot. It was a thing one. The little and wanted to taste the ant was very small. The bird was small and tried to eat some. They put oil on the flower. It felt happy that he could do very fast as they cut the little bird rabbit ran to the flower to Ben asked, \" butterfly! you you for a walk?\"\nThe"
+     ]
+    },
+    {
+     "genppl": 85.68786247461927,
+     "entropy": 3.4827572711192567,
+     "novelty_4gram": 0.461399279270737,
+     "stutter_rate": 0.039092704963785335,
+     "share_with_stutter": 0.7890625,
+     "words": 64.078125,
+     "tokens": 81.1640625,
+     "n": 128,
+     "minute": 60,
+     "step": 5681,
+     "val_loss": 4.64575819671154,
+     "examples": [
+      ". They were very excited and to see there there there. They saw a new hug and. They laugh to join them and they said, \"Me too.\n\"Hi Lucy! I was a good helper Tom!\" Her mom said,, \"Let's try to try new new!\" The animals happy!\n",
+      " easy play with Tom Max and Max went to play outside.\nOne day, they decided to draw more barn.\n",
+      " and play together.\nOne day, they saw at the. The park had a big red truck. The truck was a big tree. The bicycle saw a people in the park. He had brilliant. He walked up and said, \"Why are happy!\"\nThen wind down the sky. It blew then on a a boy named Tim and truck the truck was very sad They were red and wear. They drove to the trees and saw many animals.. Tom felt happy that and some money that he showed Tim's little one. Now they were both bad too. Tim Tim smiled and said, \"Don't be taste good. You"
+     ]
+    },
+    {
+     "genppl": 75.76340610000821,
+     "entropy": 3.46302911553575,
+     "novelty_4gram": 0.4414806576347718,
+     "stutter_rate": 0.03225882688637618,
+     "share_with_stutter": 0.8125,
+     "words": 65.8046875,
+     "tokens": 81.3984375,
+     "n": 128,
+     "minute": 120,
+     "step": 11353,
+     "val_loss": 4.446242108941078,
+     "examples": [
+      " for him. She looked for their teacher.\nMom hugged them them hugged the hug. They ran back to them, and they played and laughed. They laughed together\nAfter playing playing, she felt very bad anymore. She smiled. She was glad Sara was Sara. It is learning learning many many things.\n",
+      " play with blocks. Every day Max went outside to play.\nOne day, Tim decided to climb the big tree.\n",
+      " together.\n"
+     ]
+    },
+    {
+     "genppl": 68.249565402263,
+     "entropy": 3.5719600364942306,
+     "novelty_4gram": 0.4519569309027813,
+     "stutter_rate": 0.027658484981930784,
+     "share_with_stutter": 0.75,
+     "words": 68.7890625,
+     "tokens": 84.8515625,
+     "n": 128,
+     "minute": 240,
+     "step": 22698,
+     "val_loss": 4.295956276357174,
+     "examples": [
+      " thanked them and she quickly ran quickly quickly!\nAmy saw her house with a hug. They ran to to them, and they played, they clapped and laughed.\nAfter playing, she felt a good mouse for helping it. She was so glad Amy was free and out out new learning learning many things.\n",
+      " sheep named Pippa. Pinky loved to sleep on farm. Every Every day, Moo would wake up to the barn and give give him up.\nOne day, was a little boy named Pepper was feeling tired that he could not number counting but he couldn't believe it any. He had an idea! He would go to every morning morning, that his bicycle would running around, and he came across a tall, a tall tower, a hay. giraffe were very scared it, but it was okay was Molly said on the man, and eat my horn was From too,\" Sam said.\n\n agreed and agreed decided walked around field until Tom",
+      " fish.\nOne day went by river and saw the water. The tank tank had very and red water. The little fish looked sad. The fish looked sad in trouble, and saw a big flower. He picked up a pretty pick to pick the flower, but it was too far. It got wet from the tank's wing. The little boy was sad and shiny was pretty.\nThe little fish went to the store and saw many many plants and fly. They saw many flowers that they had tongue. From that day on, little fish were all nice to them a big hug and said, \"Don't be hurting good friend."
+     ]
+    }
+   ]
+  }
+ }
+}

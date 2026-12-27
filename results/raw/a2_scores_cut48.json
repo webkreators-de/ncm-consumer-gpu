@@ -1,0 +1,636 @@
+{
+ "barriers": {
+  "real_text": {
+   "genppl": 19.486695970788283,
+   "entropy": 3.284286416941205,
+   "novelty_4gram": 0.18854994429625832,
+   "stutter_rate": 0.0018544384814868809,
+   "share_with_stutter": 0.0625,
+   "words": 34.5625,
+   "tokens": 42.875,
+   "n": 128
+  },
+  "word_shuffled": {
+   "genppl": 943.2428496642825,
+   "entropy": 3.278781231239202,
+   "novelty_4gram": 0.9791491443815707,
+   "stutter_rate": 0.01621243489298259,
+   "share_with_stutter": 0.4296875,
+   "words": 34.421875,
+   "tokens": 42.34375,
+   "n": 128
+  },
+  "one_sentence_x10": {
+   "genppl": 4.112619367299342,
+   "entropy": 2.0211293587463066,
+   "novelty_4gram": 0.4456644144144144,
+   "stutter_rate": 0.06365811834561835,
+   "share_with_stutter": 0.078125,
+   "words": 29.015625,
+   "tokens": 43.765625,
+   "n": 128
+  }
+ },
+ "runs": {
+  "ar_s1": {
+   "arm": "ar",
+   "lr": 0.001,
+   "seed": 1,
+   "steps": 130293,
+   "params_trainable_M": 13.842816,
+   "params_non_embedding_M": 10.647552,
+   "points": [
+    {
+     "genppl": 33.41550832880862,
+     "entropy": 3.414188171887467,
+     "novelty_4gram": 0.2496527777777778,
+     "stutter_rate": 0.003181851115104768,
+     "share_with_stutter": 0.09375,
+     "words": 39.3125,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 15,
+     "step": 8423,
+     "val_loss": 1.778091173619032,
+     "examples": [
+      " fun. They did not know that the hard rock was not round to the slide. The bear did not like his shirt. He was in his red shirt all by himself.\nTim's mom saw what happened and came to see. She",
+      " and careful. There might be lots of rabbits birds and squirrels, but they are not looking.\"\n\"That is a naughty, Lily. What do you do? Maybe the wolf is smart and trust us. Let's go and see what",
+      " had a fun day together.\nFrom that day on, Squirrel and Lily knew they could always count on each other. They stayed close friends, and the bird would count from one.\nOnce they soared together, they soon played together all"
+     ]
+    },
+    {
+     "genppl": 32.37777204877168,
+     "entropy": 3.430690488531895,
+     "novelty_4gram": 0.23055555555555557,
+     "stutter_rate": 0.002234802109691792,
+     "share_with_stutter": 0.0859375,
+     "words": 39.0390625,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 30,
+     "step": 16845,
+     "val_loss": 1.6827306151390076,
+     "examples": [
+      " fun to watch.\nOne day, a boy named Tim came to the park. He saw Spot playing with his tire. Tim was very happy. He wanted to play too. He said, \"Spot, do you want to play with",
+      " and careful. There are strokes, rabbits, squirrels, spiders,Some areThank you.\"\n\"That is still right, Lily. What trouble is that smell at the sky?\" Mom asks.\nLily and Ben are curious. They",
+      " had a bright sunshine sun in his room. He liked to play outside with his friends. One day, Tim was playing with his friends when they saw a big tree.\nTim said to his friend, Sam, \"Look at the big"
+     ]
+    },
+    {
+     "genppl": 29.928692326058556,
+     "entropy": 3.4322505539985166,
+     "novelty_4gram": 0.2345486111111111,
+     "stutter_rate": 0.0029980193800820737,
+     "share_with_stutter": 0.1015625,
+     "words": 39.328125,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 60,
+     "step": 33693,
+     "val_loss": 1.611470129340887,
+     "examples": [
+      " fun to watch where it went. They went outside to play and laugh all day long.\nOne day, when they were playing, they saw a fire in the grass. It was burning dark and Sam knew he had to help. He",
+      " and careful. There are strokes, rabbits, squirrels, rabbits, rabbits, rabbits and birds. Spot is a big and fluffy toy. He likes to wag his tail and play with his best friend, Sara.\nOne day, Sara",
+      " had a bright brain and loved to play.\nOne day, the sun and the grill were very tired. They did not want to sleep. They wanted to play more. The grill did not want to sleep. So, it tried to"
+     ]
+    },
+    {
+     "genppl": 30.47623168197942,
+     "entropy": 3.451750529569944,
+     "novelty_4gram": 0.23385416666666664,
+     "stutter_rate": 0.0018677847540374845,
+     "share_with_stutter": 0.0703125,
+     "words": 39.203125,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 120,
+     "step": 67391,
+     "val_loss": 1.5388525053858757,
+     "examples": [
+      " fun to watch.\nAlice decided to find her idea. She asked the monkey, \"Do you know what is in the old tree in the park?\" The monkey said, \"I think it is a secret note for someone to read.\"",
+      " and careful. There are strokes and rabbits. They are friendly.\"\nAnna and Ben went to the rabbit and the turtle. They put the books in a small box. They closed the box and locked the lid. They threw away the",
+      " had a bright brain and loved to play.\nOne day, the rock and the grill went to the park to play. They saw a big ice cream cone on the ground. The Andy said, \"Let's get ice cream!\" The"
+     ]
+    },
+    {
+     "genppl": 27.570137605780943,
+     "entropy": 3.442172057940052,
+     "novelty_4gram": 0.2270833333333333,
+     "stutter_rate": 0.0020661680920726973,
+     "share_with_stutter": 0.078125,
+     "words": 38.9375,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 240,
+     "step": 130293,
+     "val_loss": 1.4680602848529816,
+     "examples": [
+      " fun to watch.\nAlice decided to find her camera. She looked all around the backyard and finally found her camera behind the tree. She picked it up and gave it a big hug.\nAlice was so proud of herself. She had",
+      " and careful. There are strokes and windows. You can make aSome arner on the sunrise. They will be proud of you.\"\nLila thinks that is cool. She wants to touch the windows and flowers. She looks around and",
+      " had a bright brain and loved to play.\nOne day, the rock and the grill were playing a game of hide and seek. The rock hid behind a big tree and the grill counted to ten. The rock looked and looked, but"
+     ]
+    }
+   ]
+  },
+  "ncm_s1": {
+   "arm": "ncm",
+   "lr": 0.001,
+   "seed": 1,
+   "steps": 22602,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 198.4122891734561,
+     "entropy": 3.149759170588318,
+     "novelty_4gram": 0.6134207451044768,
+     "stutter_rate": 0.0584267056925889,
+     "share_with_stutter": 0.7734375,
+     "words": 32.2578125,
+     "tokens": 40.1328125,
+     "n": 128,
+     "minute": 15,
+     "step": 1092,
+     "val_loss": 5.198747560381889,
+     "examples": [
+      " camera. She wanted to eat her mommy mommy, but she could not find yummy food. One day, her, and Lily saw a a big hug with a. Lily was happy. SheFrom that day on the girl and went home,",
+      " liked to pick over this bench. They see always big that Sara says.\nOK, Ben. But you did not want to go back to the park withings. They pretended there is danger. They likes their balloons and blows it away",
+      " to eat the food and a little cat went away. The dog said no was a soft and gentle. They became happy. day, a little girl named Fluffy and Spot went food food Spot away.\"\nMax and Max felt fast and ran"
+     ]
+    },
+    {
+     "genppl": 162.03888710646652,
+     "entropy": 3.1596657353171413,
+     "novelty_4gram": 0.5712820586154822,
+     "stutter_rate": 0.05455297327492725,
+     "share_with_stutter": 0.78125,
+     "words": 33.125,
+     "tokens": 40.7109375,
+     "n": 128,
+     "minute": 30,
+     "step": 2457,
+     "val_loss": 4.820160314440727,
+     "examples": [
+      " snack. He wanted to keep his mom, but he yet and his and family. One day, Spot and his friend. They had a big hug with a treats. He was there. is always water. They played home home, but",
+      " nice Anna and started to look at the microscope. and said, \" wait suggested, Fluffy are you so one you and Spot went to the animals to to the stable. They hoped there to be better and their friends. They have to have",
+      " found a big ball near the bench. The dog said, \"My no can help me,\" Spot Spot, there was happy. The little dog named Tim.Tim went to the park and play near the sun with. He ran to Spot"
+     ]
+    },
+    {
+     "genppl": 106.10547720474688,
+     "entropy": 3.03843693839479,
+     "novelty_4gram": 0.4767414147340123,
+     "stutter_rate": 0.04453540791103653,
+     "share_with_stutter": 0.671875,
+     "words": 31.1953125,
+     "tokens": 38.1171875,
+     "n": 128,
+     "minute": 60,
+     "step": 5325,
+     "val_loss": 4.547477439045906,
+     "examples": [
+      " play. She wanted to make her mom was happy, but but her mom could not eat. One day,, her mom took her, a big spoon, some soup cake was. She put the spoons on the cookies and her mom was",
+      " was to up to the park. She saw a big tree and. She thought, \"Lucy, look look at the toys, but with shapes and shapes. has has toers the animals. They liked to play with their toys and some",
+      "\nMom was sitting at the floor. The looked at Tim and said, \"Okay, let's get stuck's home.\"\nThey took a stick stick and blocking the path. They will know you are happy. They ran and home from"
+     ]
+    },
+    {
+     "genppl": 97.71826108408587,
+     "entropy": 3.136625273869841,
+     "novelty_4gram": 0.47151144190018685,
+     "stutter_rate": 0.041007418600342724,
+     "share_with_stutter": 0.6875,
+     "words": 33.765625,
+     "tokens": 41.2734375,
+     "n": 128,
+     "minute": 120,
+     "step": 11114,
+     "val_loss": 4.32277150452137,
+     "examples": [
+      " wanted. He wanted to keep her mom happy, but she didn't lose oven climb in the attic.\nOne day, a big, funny frog frog and it was a purple frog. He lived in a small house. His mom was",
+      " to pick her up with her mom. She saw a big mess and said, \"Lily, look look at these these, those, these are study these these and and liked toys. They liked to learn their colors. They have to be",
+      " she saw while talking. Spot ran to the cat. The said, \"Don't worry, help Spot, Spot!\"\nOne day, a big dog named went to the park. They will help you.\" He and ran away. The"
+     ]
+    },
+    {
+     "genppl": 94.73081457913678,
+     "entropy": 3.1427638054514,
+     "novelty_4gram": 0.4678571779225277,
+     "stutter_rate": 0.034345509299657045,
+     "share_with_stutter": 0.609375,
+     "words": 32.84375,
+     "tokens": 40.796875,
+     "n": 128,
+     "minute": 240,
+     "step": 22602,
+     "val_loss": 4.167462855577469,
+     "examples": [
+      " now. He wanted to keep with her mom, but her mom said, no to make her happy again.\n",
+      " Anna reached over to her bench. She sees a big kite swing, so he says, \"Mia, look at that, that are lovely swing!\" Mia says. \"I admire there too!\" The animals likes have their their vehicles. \"",
+      " bird away. The bird looked at the cat and said, \"I lost toy and gentle gentle. I'll see you.\"\nThen Tim felt happy. He went back to the cat back. He ran away away. He tried to catch"
+     ]
+    }
+   ]
+  },
+  "ar_s2": {
+   "arm": "ar",
+   "lr": 0.001,
+   "seed": 2,
+   "steps": 131060,
+   "params_trainable_M": 13.842816,
+   "params_non_embedding_M": 10.647552,
+   "points": [
+    {
+     "genppl": 34.09103422714164,
+     "entropy": 3.435107903606256,
+     "novelty_4gram": 0.24479166666666669,
+     "stutter_rate": 0.0021138199359012066,
+     "share_with_stutter": 0.078125,
+     "words": 38.7578125,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 15,
+     "step": 7707,
+     "val_loss": 1.7975006885826588,
+     "examples": [
+      " were a shiny cord in a box. The box had a lock inside. Tom wanted to unlock the box. He asked his big sister, Sue, \"Can you help me?\"\nSue said, \"I can open the box. It",
+      " a little girl named Lily came out of behind the bushes. She saw Tim and said, \"Hi, I'm Lily. Can I play with your ball?\" Tim was excited and said, \"Yes, you can play with me!\"\n",
+      " help, sometimes even fair friends can do big things.\nOne sunny day, Tim and Lily were playing near the exit of the exit. They ran, jumped, and laughed all day long. The exit was far away, and they couldn"
+     ]
+    },
+    {
+     "genppl": 33.84855871679485,
+     "entropy": 3.448797479298679,
+     "novelty_4gram": 0.25416666666666665,
+     "stutter_rate": 0.0018482918873543876,
+     "share_with_stutter": 0.0703125,
+     "words": 38.5,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 30,
+     "step": 15907,
+     "val_loss": 1.6913304850459099,
+     "examples": [
+      " were a frustrated little puppy named Spot. Spot was sad because he could not find any toys. One day, he saw a big ball. The ball was red and big. Spot thought, \"I want to play with the ball too!\"",
+      " day at school together.\nJane was thrilled to have had managed to do it and she wanted to all the stickers but the best thing to do was be like the first or the first one would get the first treat. But, as she",
+      "!\" Amy felt happy and proud as her big brother Ben weighted up. They played some more and had a great day together.\nAfter a while, Amy and Ben decided to go home. They swam back to their house to open the"
+     ]
+    },
+    {
+     "genppl": 29.860016060288785,
+     "entropy": 3.4392337690198964,
+     "novelty_4gram": 0.23125,
+     "stutter_rate": 0.0016697229690650743,
+     "share_with_stutter": 0.0625,
+     "words": 38.6640625,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 60,
+     "step": 32400,
+     "val_loss": 1.6118959970772266,
+     "examples": [
+      " were sad. Then, Tim saw a big turn in the park. He had an idea. \"Let's play a game!\" he said. \"I will hide first, and you can find me!\" He picked up the torn treat and",
+      " day at school together.\nOne day, Tim and his friends were playing a game. They were all good at fast thinking they could run like the winners. Tim would flap his big, strong legs to try to touch a's face",
+      "!\" Amy felt happy and proud as her big brother helped her learn how to be strong.\nFrom that day on, Amy and Tom walked in their class together, helping each other and having fun. They learned that who you are or not"
+     ]
+    },
+    {
+     "genppl": 27.179874028444576,
+     "entropy": 3.4353873648460747,
+     "novelty_4gram": 0.2203125,
+     "stutter_rate": 0.001958322546557841,
+     "share_with_stutter": 0.0625,
+     "words": 38.796875,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 120,
+     "step": 66092,
+     "val_loss": 1.5393700897693634,
+     "examples": [
+      " were a little dog named Max. Max was a very naughty dog. He liked to play in the mud and get dirty. One day, Max found a big bucket of water under a big tree. He was very happy and thought the water",
+      " a little girl named Lily came to Max's town. She saw the sad tree and said, \"Why are you so sad?\" Max told her about the big cat at the top of the hill. Lily wanted to help Max, so she",
+      " help, sometimes it is better to stay calm and learn more about others. So, Mia and her mommy sat and read together. They learned a lot, and they were happy they used the novel to learn.\nThen, the parrot flew"
+     ]
+    },
+    {
+     "genppl": 27.8235771930028,
+     "entropy": 3.4424494640971837,
+     "novelty_4gram": 0.22916666666666663,
+     "stutter_rate": 0.0016496265142365912,
+     "share_with_stutter": 0.0546875,
+     "words": 38.7421875,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 240,
+     "step": 131060,
+     "val_loss": 1.4672432877123356,
+     "examples": [
+      " were scared. Then, Tim had an idea. He used the microphone to talk to two deaf dogs. They all talked loud and happy. The dogs did not want to eat Tim, but they could play with the microphone. Soon, Tim",
+      " day at school together.\nOne day, Tim and his mom were walking to school. Tim saw a big yet in the park. The yet was now available to stay with Tim. They talked to the yet and Tim said, \"Hi",
+      "!\" Amy felt happy and proud.\nThen, Amy saw her little brother, Tim. Tim was not holding the cup. The cup fell too, and it hit the floor. The cups were very fragile, but they broke into pieces."
+     ]
+    }
+   ]
+  },
+  "ncm_s2": {
+   "arm": "ncm",
+   "lr": 0.001,
+   "seed": 2,
+   "steps": 22698,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 160.15390453445855,
+     "entropy": 3.096556280077961,
+     "novelty_4gram": 0.5919255279980152,
+     "stutter_rate": 0.05583565263439773,
+     "share_with_stutter": 0.828125,
+     "words": 33.3984375,
+     "tokens": 41.734375,
+     "n": 128,
+     "minute": 15,
+     "step": 1422,
+     "val_loss": 5.181968495249748,
+     "examples": [
+      ". She likes her to look for them. She likes the play with the dog and hug they hug. She hugs feels and angry. Sara Sara Sara Sara Sara way.\n\"Hi, Anna?\" Sara cried. Tom is happy She says",
+      " in the house. The cat went went outside to play.\nOne day, the cat went to meet the closet for the animals\n small house, he saw a little boy named Tim. Lucy was sad because could find Tom, but he",
+      " to play playing in the trumpet. One day, he saw his friend out from down wet and wet. The bug was sad bird. The uncomfortable wave was sad to play. Suddenly, he saw a clean up. The way looked up."
+     ]
+    },
+    {
+     "genppl": 137.2041167012264,
+     "entropy": 3.1346924160608935,
+     "novelty_4gram": 0.5515843511066767,
+     "stutter_rate": 0.04923256924643052,
+     "share_with_stutter": 0.7734375,
+     "words": 32.96875,
+     "tokens": 41.1484375,
+     "n": 128,
+     "minute": 30,
+     "step": 2846,
+     "val_loss": 4.881884530186653,
+     "examples": [
+      " the girl and came hugs. She hugged them.\nMom hugged her and hugged herWe hug. They's smile and they laughed. They laughed and laughed.\n\"\"Hello, she was a good helper,\" Tom said.\nLily",
+      " easy to play. Every day Max went outside to play outside in the park. they decided to go to the field.\n",
+      " the cat with the hose hose. While he was walking, found a tiny bug again again. The flower was scared in a big tree.The brown face wanted want to play.\nSuddenly, saw a big big squash in the garden."
+     ]
+    },
+    {
+     "genppl": 111.29477678973109,
+     "entropy": 3.160502823788529,
+     "novelty_4gram": 0.4589324335510397,
+     "stutter_rate": 0.03876865487010468,
+     "share_with_stutter": 0.7265625,
+     "words": 32.5234375,
+     "tokens": 41.140625,
+     "n": 128,
+     "minute": 60,
+     "step": 5681,
+     "val_loss": 4.64575819671154,
+     "examples": [
+      ". They were very excited and to see there there there. They saw a new hug and. They laugh to join them and they said, \"Me too.\n\"Hi Lucy! I was a good helper Tom!\" Her mom said,",
+      " easy play with Tom Max and Max went to play outside.\nOne day, they decided to draw more barn.\n",
+      " and play together.\nOne day, they saw at the. The park had a big red truck. The truck was a big tree. The bicycle saw a people in the park. He had brilliant. He walked up and said, \""
+     ]
+    },
+    {
+     "genppl": 93.63971422399787,
+     "entropy": 3.144429549071007,
+     "novelty_4gram": 0.43125109549126445,
+     "stutter_rate": 0.03258763827206965,
+     "share_with_stutter": 0.6953125,
+     "words": 34.53125,
+     "tokens": 42.484375,
+     "n": 128,
+     "minute": 120,
+     "step": 11353,
+     "val_loss": 4.446242108941078,
+     "examples": [
+      " for him. She looked for their teacher.\nMom hugged them them hugged the hug. They ran back to them, and they played and laughed. They laughed together\nAfter playing playing, she felt very bad anymore. She smiled. She",
+      " play with blocks. Every day Max went outside to play.\nOne day, Tim decided to climb the big tree.\n",
+      " together.\n"
+     ]
+    },
+    {
+     "genppl": 83.54630565426018,
+     "entropy": 3.2333140898099133,
+     "novelty_4gram": 0.4398363617932834,
+     "stutter_rate": 0.030405548115797702,
+     "share_with_stutter": 0.65625,
+     "words": 35.15625,
+     "tokens": 43.0703125,
+     "n": 128,
+     "minute": 240,
+     "step": 22698,
+     "val_loss": 4.295956276357174,
+     "examples": [
+      " thanked them and she quickly ran quickly quickly!\nAmy saw her house with a hug. They ran to to them, and they played, they clapped and laughed.\nAfter playing, she felt a good mouse for helping it. She was",
+      " sheep named Pippa. Pinky loved to sleep on farm. Every Every day, Moo would wake up to the barn and give give him up.\nOne day, was a little boy named Pepper was feeling tired that he could not number counting but",
+      " fish.\nOne day went by river and saw the water. The tank tank had very and red water. The little fish looked sad. The fish looked sad in trouble, and saw a big flower. He picked up a pretty pick to"
+     ]
+    }
+   ]
+  },
+  "ncm2_s1": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 1,
+   "steps": 21626,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 162.13904092237615,
+     "entropy": 3.10178269690907,
+     "novelty_4gram": 0.5921922586937569,
+     "stutter_rate": 0.06015514659662338,
+     "share_with_stutter": 0.8125,
+     "words": 32.640625,
+     "tokens": 40.0859375,
+     "n": 128,
+     "minute": 15,
+     "step": 1385,
+     "val_loss": 4.956483840942383,
+     "examples": [
+      " room. He wanted to keep his mom, but he also had a weird boy.\n\nOne day, Tim Tim went to the big room with a big Maybe he was very room could. He always knew he needed needed, but he",
+      " was happy to take of day. They both learned a small, he always helpful to help others.\n",
+      " talking talking and they were flying they were going to home.\n"
+     ]
+    },
+    {
+     "genppl": 128.8808745955942,
+     "entropy": 3.035788458840148,
+     "novelty_4gram": 0.5202222986300152,
+     "stutter_rate": 0.05725404848722733,
+     "share_with_stutter": 0.734375,
+     "words": 30.8203125,
+     "tokens": 38.8984375,
+     "n": 128,
+     "minute": 30,
+     "step": 2797,
+     "val_loss": 4.717894956469536,
+     "examples": [
+      " go. He wanted to go to his mom, he would let the door to explore.\nOne day, Tim and Tim went home with a big, colorful, on some room. He put the cake on the food, and Tim Tim",
+      " was happy to buy the bird. They were both happy that they had words.\n\"Wow, look look that pretty bracelet,\" said Tim.\n\"Be good. You are good like to job and their others. and you have you",
+      " found a magic, red ball. The red said home, \"That friendship is a picture!\" They became good happy.\n"
+     ]
+    },
+    {
+     "genppl": 137.28655569991247,
+     "entropy": 3.167749334835165,
+     "novelty_4gram": 0.559701839128038,
+     "stutter_rate": 0.04061673335371495,
+     "share_with_stutter": 0.6640625,
+     "words": 33.84375,
+     "tokens": 40.7421875,
+     "n": 128,
+     "minute": 60,
+     "step": 5635,
+     "val_loss": 4.540110304951668,
+     "examples": [
+      " kitchen. She wanted to make her mom was happy, but didn't want some treats. One day, she found a big cake, a big oven with a cake. The cake was making a big cake of the cake home, and left",
+      " was happy to cake at them. It to eat the carrot and said, \"Lily, do you have look at that shop, but MrMr. Mr. You are good pets. those are herbs for your friends. Do you to have",
+      " she talking her.\n\"Mom, look at this letter card. \"I showed me?\" Sue guess. \"I can can find a big dog. Maybe we have the path. They will see you.\"\nThey swam and swam."
+     ]
+    },
+    {
+     "genppl": 99.15608684639415,
+     "entropy": 3.13984385560128,
+     "novelty_4gram": 0.4658151221055006,
+     "stutter_rate": 0.04151472556224242,
+     "share_with_stutter": 0.6953125,
+     "words": 32.8671875,
+     "tokens": 40.546875,
+     "n": 128,
+     "minute": 120,
+     "step": 11091,
+     "val_loss": 4.353735730051994,
+     "examples": [
+      " wanted dinner. He wanted to take, his mom sad, but he did not want eat. One day, Tim saw a big, funny funny frog. He was very very angry. His friends looked at the small fish, and he was",
+      " was Lily pick up the bench. She sees a happy bird and he says, \"Ben, you look at that that is scary. The big bird is so! You are too good to eat things for you. But you have to be",
+      " big, talking cat. He ran to the park The cat said, \"I can help me help, Tim!\"\nBut that day, a dog named Tim was counting. Tim loved Tim. Tim was very and brave. He tried to"
+     ]
+    },
+    {
+     "genppl": 93.8792454345361,
+     "entropy": 3.206230844406341,
+     "novelty_4gram": 0.459899462290424,
+     "stutter_rate": 0.035530504761361464,
+     "share_with_stutter": 0.6796875,
+     "words": 33.2421875,
+     "tokens": 41.125,
+     "n": 128,
+     "minute": 240,
+     "step": 21626,
+     "val_loss": 4.140355549752712,
+     "examples": [
+      " cake. He wanted to go to show her mom, but mom said no no to eat.. One day, Tom saw a big, funny boat. The tasteelly\". there was always.. always laughed and knew because his mom ate",
+      " wanted to roll it up. It wanted to to eat, so he said, \"Hi, you look at this and say, \"Hi, study. Fox. You are good friends like the park and their colors. Can you have like",
+      " found a big envelope. Spot ran to the dog. The dog lost his name. The dog and dog became a happy dog, others, a big dog.\nThe dog says, \"I will melt you\". He wants the cat to"
+     ]
+    }
+   ]
+  },
+  "ncm2_s2": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 2,
+   "steps": 22180,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 166.57884121749834,
+     "entropy": 3.05781448229627,
+     "novelty_4gram": 0.5821200253973505,
+     "stutter_rate": 0.059410591417803645,
+     "share_with_stutter": 0.84375,
+     "words": 31.75,
+     "tokens": 39.4296875,
+     "n": 128,
+     "minute": 15,
+     "step": 1369,
+     "val_loss": 5.053469970822334,
+     "examples": [
+      " days and the girl was excited and impatient.\nMom hugged her her and hugged them a hug They kissed on them and laughed. They laughed and and clapped clapped.\n\"No,, she asked her mom. Her mom said His mom",
+      ". From that that on on, Lily and Sam Sam spirit went outside and play with a squirrel in a field.\n",
+      " tree. One day, the child and they saw the park park at the park again again again.\n"
+     ]
+    },
+    {
+     "genppl": 160.59878259466112,
+     "entropy": 3.115657722577785,
+     "novelty_4gram": 0.574541175219996,
+     "stutter_rate": 0.05616632762221581,
+     "share_with_stutter": 0.8203125,
+     "words": 32.375,
+     "tokens": 39.921875,
+     "n": 128,
+     "minute": 30,
+     "step": 2765,
+     "val_loss": 4.830811232328415,
+     "examples": [
+      " put them and gave them back to giving them.\nMom hugged them and a hug. They ran and it together. They laughed and and laughed together. They's mom saw them gone gone at the younger little. Their's mom said glad",
+      ".. \n that day on the adventures that that morning out Every time as would wake up, and never woke up the race!\n",
+      ", while he was by the park park, he saw something walking in his way.\n"
+     ]
+    },
+    {
+     "genppl": 111.8918305566721,
+     "entropy": 3.179108281207977,
+     "novelty_4gram": 0.48636363381688597,
+     "stutter_rate": 0.04864968467149906,
+     "share_with_stutter": 0.796875,
+     "words": 34.3984375,
+     "tokens": 42.2421875,
+     "n": 128,
+     "minute": 60,
+     "step": 5582,
+     "val_loss": 4.652330756187439,
+     "examples": [
+      " the cat and the dog was hungry and saw them.\nMom saw a dog and dog started to chew them away. They both laughed and laughed and laughed together.\nAfter playing, the big dog a bad man. It was a good",
+      " Tom loved to go play in the park. Every day day, he would sit on on his bed made him him. His mom told him that that there was a little bear named Ben was not nervous. He was a bit scared, but",
+      "\nOne day, a little boy Tim was playing in the, he saw a big red truck. The truck was scared. The looked very angry. It looked in in trouble, and he saw a big flower. He tried to catch the"
+     ]
+    },
+    {
+     "genppl": 106.09685863392879,
+     "entropy": 3.1563926047879187,
+     "novelty_4gram": 0.4839016094545262,
+     "stutter_rate": 0.03456334957861844,
+     "share_with_stutter": 0.640625,
+     "words": 33.6875,
+     "tokens": 41.2890625,
+     "n": 128,
+     "minute": 120,
+     "step": 11014,
+     "val_loss": 4.475165963172913,
+     "examples": [
+      " was very excited and quickly quickly put them!\nMom heard noticed something strange happened. She said, \"Oh no, Lucy Lucy!\" They laughed and laughed laughed.\nJust then, she saw had taken the baby chickly. She was",
+      " named Farmer Molly liked to crawl at the sky. Every day, the big cow would wake up to the barn and give up the cow beef. He saw that a big bear was all his.. \nThe cow was thrilled that he",
+      "."
+     ]
+    },
+    {
+     "genppl": 88.14315676639613,
+     "entropy": 3.186391780802145,
+     "novelty_4gram": 0.4356175912707845,
+     "stutter_rate": 0.03648771425679839,
+     "share_with_stutter": 0.6875,
+     "words": 34.0625,
+     "tokens": 42.1328125,
+     "n": 128,
+     "minute": 240,
+     "step": 22180,
+     "val_loss": 4.268875673413277,
+     "examples": [
+      " Yes, you can tell them next.\"\nThe next day Mia and Mia hug the kitten hug and hug them them together, and they laughed laughed. they laughed.\nAfter playing, she saw another mouse. The squirrel was very good at",
+      " with her blocks that he went outside to play outside. Every day he lay down on on his nose and put. \n",
+      "..\n"
+     ]
+    }
+   ]
+  }
+ }
+}

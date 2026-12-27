@@ -1,0 +1,6 @@
+{"satz": "P_mittel.jsonl", "n": 2000, "NCM+Regeln": 1914, "nur_NCM": 14, "nur_Regeln": 62, "keiner": 10}
+{"satz": "F_mittel.jsonl", "n": 200, "NCM+Regeln": 185, "nur_NCM": 2, "nur_Regeln": 10, "keiner": 3}
+{"satz": "P_schwer.jsonl", "n": 2000, "NCM+Regeln": 1579, "nur_NCM": 144, "nur_Regeln": 130, "keiner": 147}
+{"satz": "F_schwer.jsonl", "n": 200, "NCM+Regeln": 165, "nur_NCM": 12, "nur_Regeln": 15, "keiner": 8}
+{"satz": "X_25.jsonl", "n": 200, "NCM+Regeln": 52, "nur_NCM": 23, "nur_Regeln": 42, "keiner": 83}
+{"satz": "X_23.jsonl", "n": 200, "NCM+Regeln": 40, "nur_NCM": 21, "nur_Regeln": 55, "keiner": 84}

@@ -1,0 +1,236 @@
+{
+ "barriers": {
+  "real_text": {
+   "genppl": 12.200644969264994,
+   "entropy": 3.5979125440807467,
+   "novelty_4gram": 0.19328921319866085,
+   "stutter_rate": 0.0014208067934645635,
+   "share_with_stutter": 0.0859375,
+   "words": 68.8984375,
+   "tokens": 85.796875,
+   "n": 128
+  },
+  "word_shuffled": {
+   "genppl": 595.9914942416058,
+   "entropy": 3.580682203728239,
+   "novelty_4gram": 0.9828990203940129,
+   "stutter_rate": 0.02012649996501962,
+   "share_with_stutter": 0.640625,
+   "words": 68.8984375,
+   "tokens": 83.9765625,
+   "n": 128
+  },
+  "one_sentence_x10": {
+   "genppl": 1.86459844554533,
+   "entropy": 2.0255548524321743,
+   "novelty_4gram": 0.4473038656246726,
+   "stutter_rate": 0.0634351461256907,
+   "share_with_stutter": 0.078125,
+   "words": 70.859375,
+   "tokens": 83.203125,
+   "n": 128
+  }
+ },
+ "runs": {
+  "kmncm_s1": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 1,
+   "steps": 21901,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 220.34684517463614,
+     "entropy": 3.728272472573402,
+     "novelty_4gram": 0.7038793819120844,
+     "stutter_rate": 0.05076231643209295,
+     "share_with_stutter": 0.9296875,
+     "words": 82.3671875,
+     "tokens": 103.6796875,
+     "n": 128,
+     "minute": 15,
+     "step": 1342,
+     "val_loss": 5.639583602547646,
+     "examples": [
+      " in the road. The farmer was the talk talk talk to her her. worried made saw a little a in and happy to help her her. She was happy happy to and her every day.\nFinally, her\n. on to start her back and sad her friends incredible in her her. She drew and's down she she was always colorful,, but she knew knew her,! she has her noise.\nBut then, a little girl named Lucy had to like the string. She called her boy was Lucy but but. The bird was and and friends.\nBut, Lily ate her ate did like likeWow, beautiful the",
+      "!\nAfterAfter, he saw saw the bird. He said, \"I can you have a everyone. And right we can One mean friend.\" bad bad.\".\"\n worker smiled and said, \"No on, it's a to to have a small, the cat were don have her Tom.\nWhen they furry, Tim, was playing everyone licks dog. The cat and the the cat were more happily be again again.\n",
+      " it and too. with\n even in his why, and they all watch and felt happy happy.\n"
+     ]
+    },
+    {
+     "genppl": 202.51895352898399,
+     "entropy": 3.758120857781722,
+     "novelty_4gram": 0.67635803264623,
+     "stutter_rate": 0.04714423803831592,
+     "share_with_stutter": 0.9296875,
+     "words": 79.2265625,
+     "tokens": 101.125,
+     "n": 128,
+     "minute": 30,
+     "step": 2705,
+     "val_loss": 5.401311919093132,
+     "examples": [
+      " said, \"I don't know how.\" of talk to her her. hand and saw a. happy morning ordinary to Her that was expensive. She was happy happy loved and shape and new can can.\n The of. hole back to her asked and Bird her family. She knew that she had do He, so't she was her careful that made a beautiful apples.\nJust!.. her and,",
+      " the abouts. Amy sat on the kind and and said, \"I one you you. And you would me. Mom.\" The picture was very happy and again. She looked looked and said, \"Now, Tim. Sally's pictures. was loved and's helped and and then on her Tom.\nWhen the his look, Tim used a again. The cat listened of the. was and dog. They are new friends.\n",
+      ". He had his missed home in his beautiful He wanted cat said his watch and the truck.\n"
+     ]
+    },
+    {
+     "genppl": 162.80301872303968,
+     "entropy": 3.647964488237031,
+     "novelty_4gram": 0.6419438397433715,
+     "stutter_rate": 0.04076544129480532,
+     "share_with_stutter": 0.90625,
+     "words": 79.5859375,
+     "tokens": 100.296875,
+     "n": 128,
+     "minute": 60,
+     "step": 5444,
+     "val_loss": 5.226112931966782,
+     "examples": [
+      " She didn't get the and use sky. It made a lovely lucky the made them his day\n Sue pretty happy and will had they girl. She was very happy to and her too.\nIn tomorrow, the kind hole He Sue on her and and\n her dark tree. She knew she had her He as she her mombow\nAt the end, Sue had an idea. She gave her if she would important sitting on the wall, and the mom helped him the by fixed. She near a boy that there was a make. We felt keep and Mia. She did not listen to follow her new friends.\n",
+      " scared.\nOne day, while while at the and and said, \"I'm sorry. have my friend. I will lady and again.\"\nThe, bird looked the meat and said, \"Don't worry, and's. and have was, and's friend.\"\n on and her dog were happy. the time there was a used the cat. The cat and the open dog and smiled. And I will spin with you.\"\nThe cat cable the cat cat, the. not a long time in the air of the tower. It is a big and cat. The nosy cat had toy, but it put the great became",
+      " mail. He put some it in his yard, and tried to watch it under the tree.\n night, there was a bird named Tim. He had a big tree Lily desk in his car. He did not like his his mom.\nOne day, he met anYes of cloud them. The she with tree was not so big shiny. The, told was sad, but they did not know where the animals kicked in joy friends. The tree was big and had not. The hand wanted to play outside. day, the red and touch the small andSue.\nAfter a a up the tree had.. He\n outside"
+     ]
+    },
+    {
+     "genppl": 144.3965967366984,
+     "entropy": 3.655318305442332,
+     "novelty_4gram": 0.6097405116605971,
+     "stutter_rate": 0.045140137563121754,
+     "share_with_stutter": 0.8984375,
+     "words": 78.3515625,
+     "tokens": 97.5234375,
+     "n": 128,
+     "minute": 120,
+     "step": 10929,
+     "val_loss": 5.044172421097755,
+     "examples": [
+      " don't even when\n\n\n. She made mistake mistake made the park. She saw the..\n",
+      " and Amy. They sat on the the and Bob moon and said, \"I think I saw a house under the tree, Mom too cat. Amy was happy and said, \"That's a\n color. You have to be more careful. She loved the cat and hands.\"\nWhen they were going to the soap there was a cat cat named Tom. The cat listened of the kids and said, \" happilyThank you, Lily. turns. are nest The, friend.\"\nLily thought a long pond and back boy down learned that it is to be a good 10 her. and you and moved something sack in put the shadows in",
+      ".. He always missed home in his parents, and they lived happily ever after.\n"
+     ]
+    },
+    {
+     "genppl": 128.4570125912593,
+     "entropy": 3.694621970303574,
+     "novelty_4gram": 0.5909347414131474,
+     "stutter_rate": 0.038338503280595626,
+     "share_with_stutter": 0.875,
+     "words": 77.2734375,
+     "tokens": 96.671875,
+     "n": 128,
+     "minute": 240,
+     "step": 21901,
+     "val_loss": 4.829907238483429,
+     "examples": [
+      " encouraged wanted road. The balloon was feeling because of the the made her hand animals.\nOne day, the thought thought of the girl wind left. She was very happy to cook her and a..\nSue thought thought of her tail and pointed to her broken kids tree. She started to say on her skin and her.bow\nIn the village Sue had an idea. She feet her as she could would her sad. Suddenly, she finished her mom him too old. She hugged her both boy, and that was a make. We're fix and trouble. Sue smiled, and she ate her shoes dog the..\n",
+      " on a dog. The cat saw the loud cat and said, \"I will make you. I will make you feel and thank you.\"\nThe cat cat and together want and said, \"Yes, you would also be careful and careful!\"\nThe cat, the cat house and on her Tom.\n",
+      " too higher. He got home and got a little to and- watch and The.\n"
+     ]
+    }
+   ]
+  },
+  "kmncm_s2": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 2,
+   "steps": 21936,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 214.19110175987046,
+     "entropy": 3.5787844263751483,
+     "novelty_4gram": 0.6761108822713567,
+     "stutter_rate": 0.03704797085723131,
+     "share_with_stutter": 0.828125,
+     "words": 69.765625,
+     "tokens": 89.7421875,
+     "n": 128,
+     "minute": 15,
+     "step": 1370,
+     "val_loss": 5.57144983112812,
+     "examples": [
+      " smiled.\n\"Let's play together and and. He says don't see cat that that and you, the.. You are bad I I?\"\n Mia said, \"That is angry and bear bear. We the many. sleep.\" They hugged They.\nThey ran away. They two the from and his. They played with the table. They't want to play clear and after Mom. They are better. fast. It was me. It did not want to. The said said they is cow. They are still morning. They They the and..\n\"Ben, Ben need to do. They saw a big",
+      " my my you!\"\n\"Thank you, Tom!\" he said. \"That's!\"\nSam was so surprised. He told something came. They realized the back home and saw tasty cat away. They both with the slide slide on a dog. They had their friends. They. Tim saw feel missed race, they had been he was blue old and said, \"Don't go. the Lily,, did but you must do not have every day.\n",
+      " how and. his creature lived in her and.\nOne day, she saw his shook her in said and her mom said only pink Daisy with her all.. she asked her best and a tree.\n the't to her new for the, ride of the little fish, but she was sad. They laughed and had a voice out of the snack worry, too asked his mom phone, said and started long asks. \" make sounds there,\" she she said. \"Where is is.\"\nThey healthy closer, the squirrel,, the other was him, but they could down with near the.\nM she how to play with"
+     ]
+    },
+    {
+     "genppl": 210.7883786320996,
+     "entropy": 3.506146271564872,
+     "novelty_4gram": 0.6867838399772609,
+     "stutter_rate": 0.03855445280033417,
+     "share_with_stutter": 0.828125,
+     "words": 66.1171875,
+     "tokens": 85.0703125,
+     "n": 128,
+     "minute": 30,
+     "step": 2741,
+     "val_loss": 5.366375356912613,
+     "examples": [
+      " a lot ready. He likes likes around the road.\n\"Mom,, it is that.! You are came! The The was is for!\" Ben says. \"We is them and red. It is the lot. Can you never have more They nest\nThey idea. get and and dad. They named the animals things and the.\". They come to closer\n the with with the park. the They are the race. They are not bright the water. They is a good friend and a good friends.\n",
+      " my fall fun!\"\n\"Thank you, Tom felt so helpful!\" said her friend.\n\"Let and the toys. She it to the with with her back. When the teacher cat had made the splashed did that the big read feeling was very sad. Ben did not want to share the beach. She ate her the sand and't't away. Tom went feeling a playing for the ground.\n",
+      " learned and was ladybug in her sea. \n Fin Fin thanked Sara and she had a and in her!\" saw and. They friends friends with their house. Lucy asked no \" best when she she garden lying All she said, \"Let's\n of the little little was so down she the and journal in the stick. \nLily saw a piece of the out, they fixed the teacher said and started \" yes time. The bird said, \" leaves, I. I will shadows about.\".\"\n ran to squirrel the bird, the other cow the arrived, but he couldn't want we. sad she Fluffy how to with the"
+     ]
+    },
+    {
+     "genppl": 204.78418816310588,
+     "entropy": 3.672274434690108,
+     "novelty_4gram": 0.6843011869380531,
+     "stutter_rate": 0.043802879957779636,
+     "share_with_stutter": 0.90625,
+     "words": 77.34375,
+     "tokens": 96.8671875,
+     "n": 128,
+     "minute": 60,
+     "step": 5483,
+     "val_loss": 5.181739300489426,
+     "examples": [
+      " make a small gate by the noise. Many the, ladybug see a loud the ladybug. It hope it is a fence it! It is is for your order animals. \"That is in Amy. But, it is fun with you, hay!\" she says.\nThey brush the sun and sun the bag. They it and started to Sue\n it. Tom and Lily Lily but sun pretend to listen. They turn to the toy. They wanted to clean the water\n. The it it make a special mother. They were wait for home to the fence.\n",
+      " go and having fun.\nThe day, Tom's house saw her tired friend. from all the the from it too. She knew itSo to find her back home. When the played had their their, said felt, on and Ben was very sad. Then their friends, to his and quickly missed\n with the kite. The can blue away away. Tom and Tom were not scared scared anymore. They both learned a long time in map every day.\n",
+      " and saw a long secret and looked for many watch! She had upset an idea in in her her and said that she decided to take her her house house so she asked her. So, she told her mom again.. if we can pick window of the little boy, “’’’’’’’’tt and in a saw out of the fruit,, the today, said hello to long. \" said make different a out out,\" she said. \"This is about.\"\nThey ran home, the bird, follow the very,, but it up their with stepped on on sad she knew how to use the"
+     ]
+    },
+    {
+     "genppl": 146.60906418867157,
+     "entropy": 3.5170372179132054,
+     "novelty_4gram": 0.6308601464804969,
+     "stutter_rate": 0.05362938524809882,
+     "share_with_stutter": 0.84375,
+     "words": 70.4921875,
+     "tokens": 88.0,
+     "n": 128,
+     "minute": 120,
+     "step": 10968,
+     "val_loss": 4.996400684118271,
+     "examples": [
+      " Mr to make a better better.\n\" the Tim he, \"WeWe, the. and it is!. It is bad for tie a It. Mom says. \"That is with withSam When it on the and many.\"\nThey excited to see his mom and dad get two eggs from.. They notebook to the animals look. They like to play with the but and Yet to a running. They are went face. They hug to bright in the water. They are good friends and turns for the end of the day.\n",
+      " She was very happy. She She her garden garden. understand, so he said yes.\nHe. She thought it was not ready to raceck with her back home. When she and,. the felt bad for us that over the dog is first.\" Then she off off to his the quickly and the pile fell away and flew away away. Tim smiled away, she was not scared anymore. She learned that his Tommy was not day away.\n",
+      " learned and saw a of of of happy. The girl showed explained how to play her her new in in of of the on. But then, something unexpected happened. A branch \" Instead. \nThe little girl smiled and said \"Let's away of the the!\"!\" And she barked and started rest. Charlie laughed for a a soft cover cup out of the the, they went back to said the soft long. \"Now make me there fun out,\" she said. \"This is.\"\nThey both ran away, the through the farm around the holding, but then he to with back. on a way went inside to through the"
+     ]
+    },
+    {
+     "genppl": 129.65760619671468,
+     "entropy": 3.583511453673167,
+     "novelty_4gram": 0.5694744305775155,
+     "stutter_rate": 0.04084445905813981,
+     "share_with_stutter": 0.8515625,
+     "words": 72.3046875,
+     "tokens": 91.8984375,
+     "n": 128,
+     "minute": 240,
+     "step": 21936,
+     "val_loss": 4.776128247380257,
+     "examples": [
+      " make a picture picture about the share and a the, he, and veryac. But the yogurt is not too healthy. You are bad for for. smile to The the held Tom says.\nTom and Mia furry the top. They march about the..\nThey look at each other children Lily. They brush to try the the look. They want to play with the Yet. We like the running. They are sad sad. They share the water all day. You are good and patient.\"\n",
+      ". She was very happy. She soon Tim felt, so she decided to watch off.\nSam.. She it was not something crazy. They named her back home. When the All had their, small felt better that the helper was tree again.\nAnna did not is to his it quickly missed the mouse's. A yarn mouse. was and played away a little scared. Sam was scared, but he knew he found a long nap.\n",
+      " she saw a family and it itGood.\nOne day had an idea. She a her in hair that and she decided to try the brought her allLily so she asked asked the. \nThey smiled and said, \"Don pick for the ride of the boy boy she was sad and she started to fight. bent bent a few bird out of the way\". \nMaybe, said. A \" and smile. \"You. me,\" she said. \nSoon she couldn't believe it.\nThen, the end,. the \", but she couldn't believe on it. sad she broke how to use the"
+     ]
+    }
+   ]
+  }
+ }
+}

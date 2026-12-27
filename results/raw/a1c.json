@@ -1,0 +1,46 @@
+{
+ "points": [
+  {
+   "batch": 1,
+   "ncm_eager": {
+    "ms_median": 213.66818062961102,
+    "ms_min": 213.1249299272895,
+    "gpu": "2044 MiB, 27 %"
+   },
+   "ncm_graph": {
+    "ms_median": 51.1727686971426,
+    "ms_min": 50.70553068071604,
+    "gpu": "2456 MiB, 79 %"
+   },
+   "graph_output_distinct_tokens": 75
+  },
+  {
+   "batch": 16,
+   "ncm_eager": {
+    "ms_median": 447.17114325612783,
+    "ms_min": 446.55748922377825,
+    "gpu": "3278 MiB, 100 %"
+   },
+   "ncm_graph": {
+    "ms_median": 424.82848558574915,
+    "ms_min": 424.52896758913994,
+    "gpu": "3460 MiB, 100 %"
+   },
+   "graph_output_distinct_tokens": 454
+  },
+  {
+   "batch": 64,
+   "ncm_eager": {
+    "ms_median": 1599.003686569631,
+    "ms_min": 1596.8166794627905,
+    "gpu": "7448 MiB, 100 %"
+   },
+   "ncm_graph": {
+    "ms_median": 1595.7133751362562,
+    "ms_min": 1595.0337694957852,
+    "gpu": "7186 MiB, 100 %"
+   },
+   "graph_output_distinct_tokens": 952
+  }
+ ]
+}

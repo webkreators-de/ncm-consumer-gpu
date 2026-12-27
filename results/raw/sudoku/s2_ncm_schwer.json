@@ -1,0 +1,38 @@
+{
+ "stufe": "hard",
+ "ladezeit_s": 0.99,
+ "vram_nach_laden_MB": 155.7,
+ "saetze": {
+  "hard/puzzles.pickle": {
+   "n": 2000,
+   "geloest_%": 86.15,
+   "zellen_%": 98.35,
+   "gueltig_%": 86.15,
+   "ms_je_brett_batch": 15.84
+  },
+  "saetze/F_schwer.jsonl": {
+   "n": 200,
+   "geloest_%": 88.5,
+   "zellen_%": 98.62,
+   "gueltig_%": 88.5,
+   "ms_je_brett_batch": 15.98
+  },
+  "saetze/X_25.jsonl": {
+   "n": 200,
+   "geloest_%": 37.5,
+   "zellen_%": 90.35,
+   "gueltig_%": 37.5,
+   "ms_je_brett_batch": 16.02
+  },
+  "saetze/X_23.jsonl": {
+   "n": 200,
+   "geloest_%": 30.5,
+   "zellen_%": 88.38,
+   "gueltig_%": 31.0,
+   "ms_je_brett_batch": 16.01
+  }
+ },
+ "gpu_frei_MB_start": 4706,
+ "ms_je_brett_batch1": 151.2,
+ "vram_spitze_MB": 1228.9
+}

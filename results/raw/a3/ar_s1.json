@@ -1,0 +1,120 @@
+{
+ "mode": "ar",
+ "seed": 1,
+ "minutes": 120.0,
+ "checkpoints": [
+  {
+   "bleu": 34.34,
+   "chrf": 61.92,
+   "faithful": 0.7191,
+   "faithful_by_triples": {
+    "1": 1.0,
+    "2": 0.966,
+    "3": 0.675,
+    "4": 0.474,
+    "5": 0.361,
+    "6": 0.1,
+    "7": 0.067
+   },
+   "missing": 0.2809,
+   "invented": 0.005,
+   "word_repeat_rate": 0.0017,
+   "inner_repeat_rate": 0.0,
+   "n": 794,
+   "minute": 5.0,
+   "step": 1235,
+   "eval_seconds": 10.7
+  },
+  {
+   "bleu": 37.96,
+   "chrf": 66.01,
+   "faithful": 0.9131,
+   "faithful_by_triples": {
+    "1": 1.0,
+    "2": 0.993,
+    "3": 0.969,
+    "4": 0.891,
+    "5": 0.784,
+    "6": 0.4,
+    "7": 0.0
+   },
+   "missing": 0.0856,
+   "invented": 0.005,
+   "word_repeat_rate": 0.001,
+   "inner_repeat_rate": 0.0,
+   "n": 794,
+   "minute": 15.0,
+   "step": 3711,
+   "eval_seconds": 10.6
+  },
+  {
+   "bleu": 37.91,
+   "chrf": 66.53,
+   "faithful": 0.9395,
+   "faithful_by_triples": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 0.981,
+    "4": 0.942,
+    "5": 0.866,
+    "6": 0.45,
+    "7": 0.133
+   },
+   "missing": 0.0542,
+   "invented": 0.0076,
+   "word_repeat_rate": 0.0007,
+   "inner_repeat_rate": 0.0,
+   "n": 794,
+   "minute": 30.0,
+   "step": 7412,
+   "eval_seconds": 11.4
+  },
+  {
+   "bleu": 38.03,
+   "chrf": 66.12,
+   "faithful": 0.9509,
+   "faithful_by_triples": {
+    "1": 1.0,
+    "2": 0.993,
+    "3": 0.994,
+    "4": 0.964,
+    "5": 0.918,
+    "6": 0.45,
+    "7": 0.133
+   },
+   "missing": 0.0416,
+   "invented": 0.0139,
+   "word_repeat_rate": 0.0007,
+   "inner_repeat_rate": 0.0,
+   "n": 794,
+   "minute": 60.0,
+   "step": 14863,
+   "eval_seconds": 10.9
+  },
+  {
+   "bleu": 37.67,
+   "chrf": 66.48,
+   "faithful": 0.9484,
+   "faithful_by_triples": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 0.988,
+    "4": 0.978,
+    "5": 0.845,
+    "6": 0.55,
+    "7": 0.2
+   },
+   "missing": 0.0491,
+   "invented": 0.0113,
+   "word_repeat_rate": 0.0003,
+   "inner_repeat_rate": 0.0,
+   "n": 794,
+   "minute": 120.0,
+   "step": 29814,
+   "eval_seconds": 10.8
+  }
+ ],
+ "params_M": 11.75616,
+ "steps": 29814,
+ "train_seconds": 7200.0
+}

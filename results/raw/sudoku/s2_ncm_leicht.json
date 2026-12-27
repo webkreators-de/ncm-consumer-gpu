@@ -1,0 +1,24 @@
+{
+ "stufe": "easy",
+ "ladezeit_s": 1.01,
+ "vram_nach_laden_MB": 155.7,
+ "saetze": {
+  "easy/puzzles.pickle": {
+   "n": 2000,
+   "geloest_%": 99.4,
+   "zellen_%": 99.97,
+   "gueltig_%": 99.4,
+   "ms_je_brett_batch": 15.79
+  },
+  "saetze/F_leicht.jsonl": {
+   "n": 200,
+   "geloest_%": 100.0,
+   "zellen_%": 100.0,
+   "gueltig_%": 100.0,
+   "ms_je_brett_batch": 15.95
+  }
+ },
+ "gpu_frei_MB_start": 4706,
+ "ms_je_brett_batch1": 155.0,
+ "vram_spitze_MB": 1228.9
+}

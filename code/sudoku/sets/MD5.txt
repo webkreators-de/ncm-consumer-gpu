@@ -1,0 +1,6 @@
+seed F/X_25: 2026120201, X_23: 2026120223 (X_20 not reachable, replaced)
+2f38a3591842c1e88af80fa1437ed493 *F_leicht.jsonl
+fe6ae418cbcb239573e831d9cde7892a *F_mittel.jsonl
+5ccf9a045e1e2d03ed00d31d49028355 *F_schwer.jsonl
+54de7aca2681a8ffde5b5461857af497 *X_23.jsonl
+2a1be5159ac3b13efc7adc5aea73523d *X_25.jsonl

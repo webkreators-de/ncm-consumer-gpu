@@ -1,0 +1,284 @@
+{
+ "barriers": {
+  "real_text": {
+   "genppl": 15.84746106379185,
+   "entropy": 3.3857730430457122,
+   "novelty_4gram": 0.44474982467307766,
+   "stutter_rate": 0.0019196335114303863,
+   "share_with_stutter": 0.0703125,
+   "words": 34.0078125,
+   "tokens": 43.1640625,
+   "n": 128
+  },
+  "word_shuffled": {
+   "genppl": 276.6402440352572,
+   "entropy": 3.391308521098277,
+   "novelty_4gram": 0.97832494092184,
+   "stutter_rate": 0.011715671742781757,
+   "share_with_stutter": 0.3203125,
+   "words": 33.6875,
+   "tokens": 42.9609375,
+   "n": 128
+  },
+  "one_sentence_x10": {
+   "genppl": 3.6566460219803383,
+   "entropy": 2.203167095611175,
+   "novelty_4gram": 0.7032423048048049,
+   "stutter_rate": 0.0625,
+   "share_with_stutter": 0.0625,
+   "words": 30.0625,
+   "tokens": 45.34375,
+   "n": 128
+  }
+ },
+ "runs": {
+  "ar_s1": {
+   "arm": "ar",
+   "lr": 0.003,
+   "seed": 1,
+   "steps": 65405,
+   "params_trainable_M": 13.842816,
+   "params_non_embedding_M": 10.647552,
+   "points": [
+    {
+     "genppl": 33.267504246355536,
+     "entropy": 3.587176773523439,
+     "novelty_4gram": 0.5220486111111111,
+     "stutter_rate": 0.0023633802465071814,
+     "share_with_stutter": 0.0703125,
+     "words": 37.0546875,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 15,
+     "step": 8421,
+     "val_loss": 2.382820926606655
+    },
+    {
+     "genppl": 28.87955902742795,
+     "entropy": 3.57413862839985,
+     "novelty_4gram": 0.5260416666666667,
+     "stutter_rate": 0.002385089309465997,
+     "share_with_stutter": 0.0859375,
+     "words": 37.2421875,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 30,
+     "step": 16850,
+     "val_loss": 2.2821840569376945
+    },
+    {
+     "genppl": 26.79801066671362,
+     "entropy": 3.5772444916985906,
+     "novelty_4gram": 0.48506944444444444,
+     "stutter_rate": 0.0016259960423563365,
+     "share_with_stutter": 0.0546875,
+     "words": 37.078125,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 60,
+     "step": 33724,
+     "val_loss": 2.194301586598158
+    },
+    {
+     "genppl": 25.866441033119187,
+     "entropy": 3.595636616819077,
+     "novelty_4gram": 0.49027777777777776,
+     "stutter_rate": 0.0032649178770744174,
+     "share_with_stutter": 0.109375,
+     "words": 37.2890625,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 120,
+     "step": 65405,
+     "val_loss": 2.0953800976276398
+    }
+   ]
+  },
+  "ncm_s1": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 1,
+   "steps": 5216,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 350.3299066294892,
+     "entropy": 3.136392826144019,
+     "novelty_4gram": 0.8850596861810028,
+     "stutter_rate": 0.051288188482009806,
+     "share_with_stutter": 0.734375,
+     "words": 29.921875,
+     "tokens": 38.875,
+     "n": 128,
+     "minute": 15,
+     "step": 649,
+     "val_loss": 6.135041028261185
+    },
+    {
+     "genppl": 272.23081120529827,
+     "entropy": 3.3683396358164432,
+     "novelty_4gram": 0.87992889594869,
+     "stutter_rate": 0.06263944878848608,
+     "share_with_stutter": 0.90625,
+     "words": 35.1640625,
+     "tokens": 44.5859375,
+     "n": 128,
+     "minute": 30,
+     "step": 1298,
+     "val_loss": 5.846584036946297
+    },
+    {
+     "genppl": 233.23269039450508,
+     "entropy": 3.334352044639972,
+     "novelty_4gram": 0.8364050649329953,
+     "stutter_rate": 0.05928923998430666,
+     "share_with_stutter": 0.84375,
+     "words": 33.8046875,
+     "tokens": 43.0859375,
+     "n": 128,
+     "minute": 60,
+     "step": 2594,
+     "val_loss": 5.612256556749344
+    },
+    {
+     "genppl": 203.34857303760595,
+     "entropy": 3.3363238806059905,
+     "novelty_4gram": 0.8185628082870771,
+     "stutter_rate": 0.0641256712353202,
+     "share_with_stutter": 0.8515625,
+     "words": 33.359375,
+     "tokens": 43.140625,
+     "n": 128,
+     "minute": 120,
+     "step": 5216,
+     "val_loss": 5.394667893648148
+    }
+   ]
+  },
+  "ar_s2": {
+   "arm": "ar",
+   "lr": 0.003,
+   "seed": 2,
+   "steps": 59899,
+   "params_trainable_M": 13.842816,
+   "params_non_embedding_M": 10.647552,
+   "points": [
+    {
+     "genppl": 36.13768612275169,
+     "entropy": 3.589318089506066,
+     "novelty_4gram": 0.5690972222222223,
+     "stutter_rate": 0.0029409956830144853,
+     "share_with_stutter": 0.0859375,
+     "words": 37.46875,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 15,
+     "step": 3914,
+     "val_loss": 2.5302818790078163
+    },
+    {
+     "genppl": 32.46527678830935,
+     "entropy": 3.587874172921611,
+     "novelty_4gram": 0.5262152777777778,
+     "stutter_rate": 0.0028790057246179234,
+     "share_with_stutter": 0.1015625,
+     "words": 37.6875,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 30,
+     "step": 9112,
+     "val_loss": 2.3637667894363403
+    },
+    {
+     "genppl": 28.890291683814432,
+     "entropy": 3.5765402382122855,
+     "novelty_4gram": 0.5234375,
+     "stutter_rate": 0.003372095893771317,
+     "share_with_stutter": 0.1171875,
+     "words": 37.875,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 60,
+     "step": 26042,
+     "val_loss": 2.213230799883604
+    },
+    {
+     "genppl": 26.711253281677767,
+     "entropy": 3.5875137360576086,
+     "novelty_4gram": 0.5039930555555556,
+     "stutter_rate": 0.002986956593283993,
+     "share_with_stutter": 0.109375,
+     "words": 37.1875,
+     "tokens": 48.0,
+     "n": 128,
+     "minute": 120,
+     "step": 59899,
+     "val_loss": 2.1020150780677795
+    }
+   ]
+  },
+  "ncm_s2": {
+   "arm": "ncm",
+   "lr": 0.01,
+   "seed": 2,
+   "steps": 10990,
+   "params_trainable_M": 12.422411,
+   "params_non_embedding_M": 10.652544,
+   "points": [
+    {
+     "genppl": 318.4274235417339,
+     "entropy": 3.2884239722717004,
+     "novelty_4gram": 0.8704254744986576,
+     "stutter_rate": 0.05945964394990064,
+     "share_with_stutter": 0.7890625,
+     "words": 33.359375,
+     "tokens": 43.0078125,
+     "n": 128,
+     "minute": 15,
+     "step": 1373,
+     "val_loss": 5.80800062417984
+    },
+    {
+     "genppl": 229.6293718279413,
+     "entropy": 3.3731493321955703,
+     "novelty_4gram": 0.8273797952745983,
+     "stutter_rate": 0.0513018044941132,
+     "share_with_stutter": 0.828125,
+     "words": 34.8671875,
+     "tokens": 44.6640625,
+     "n": 128,
+     "minute": 30,
+     "step": 2747,
+     "val_loss": 5.6001942455768585
+    },
+    {
+     "genppl": 196.70957756681813,
+     "entropy": 3.267277855506979,
+     "novelty_4gram": 0.7823244060838226,
+     "stutter_rate": 0.046099283624213186,
+     "share_with_stutter": 0.7421875,
+     "words": 33.390625,
+     "tokens": 42.3984375,
+     "n": 128,
+     "minute": 60,
+     "step": 5495,
+     "val_loss": 5.398473143577576
+    },
+    {
+     "genppl": 177.4648308536275,
+     "entropy": 3.3349742237270013,
+     "novelty_4gram": 0.7620743764982679,
+     "stutter_rate": 0.043009586988595805,
+     "share_with_stutter": 0.734375,
+     "words": 34.046875,
+     "tokens": 43.3671875,
+     "n": 128,
+     "minute": 120,
+     "step": 10990,
+     "val_loss": 5.199616685509682
+    }
+   ]
+  }
+ }
+}

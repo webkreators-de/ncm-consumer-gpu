@@ -1,0 +1,52 @@
+{
+ "arm": "ncm",
+ "lr": 0.001,
+ "minutes": 15.0,
+ "seed": 0,
+ "batch": 64,
+ "micro": 64,
+ "params_trainable_M": 12.422411,
+ "params_trainable_non_embedding_M": 10.652544,
+ "gpu_start": "1660 MiB, 0 %",
+ "checkpoints": [
+  {
+   "minute": 15.0,
+   "step": 1447,
+   "val_loss": 5.25434173643589,
+   "sample_seconds": 7.9
+  }
+ ],
+ "steps": 1447,
+ "train_seconds": 900.2,
+ "gpu_log": [
+  [
+   2.09,
+   "10414 MiB, 100 %"
+  ],
+  [
+   4.16,
+   "10414 MiB, 100 %"
+  ],
+  [
+   6.23,
+   "10414 MiB, 100 %"
+  ],
+  [
+   8.3,
+   "10414 MiB, 100 %"
+  ],
+  [
+   10.37,
+   "10414 MiB, 100 %"
+  ],
+  [
+   12.45,
+   "10414 MiB, 100 %"
+  ],
+  [
+   14.52,
+   "10414 MiB, 100 %"
+  ]
+ ],
+ "gpu_end": "10416 MiB, 99 %"
+}

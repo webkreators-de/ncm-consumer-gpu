@@ -1,0 +1,24 @@
+{
+ "stufe": "medium",
+ "ladezeit_s": 0.99,
+ "vram_nach_laden_MB": 155.7,
+ "saetze": {
+  "medium/puzzles.pickle": {
+   "n": 2000,
+   "geloest_%": 96.4,
+   "zellen_%": 99.79,
+   "gueltig_%": 96.4,
+   "ms_je_brett_batch": 15.83
+  },
+  "saetze/F_mittel.jsonl": {
+   "n": 200,
+   "geloest_%": 93.5,
+   "zellen_%": 99.56,
+   "gueltig_%": 93.5,
+   "ms_je_brett_batch": 15.97
+  }
+ },
+ "gpu_frei_MB_start": 4706,
+ "ms_je_brett_batch1": 151.5,
+ "vram_spitze_MB": 1228.9
+}

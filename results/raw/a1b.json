@@ -1,0 +1,238 @@
+{
+ "meta": {
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "torch": "2.5.1+cu121",
+  "cpu": "Model name:                              Intel(R) Xeon(R) CPU E5-2680 0 @ 2.70GHz",
+  "gpu_start": "1696 MiB, 20 %"
+ },
+ "points": [
+  {
+   "batch": 1,
+   "length": 16,
+   "hf_generate": {
+    "ms_median": 231.93273041397333,
+    "ms_min": 231.62303678691387,
+    "gpu": "1744 MiB, 14 %"
+   },
+   "lean_loop": {
+    "ms_median": 221.14623803645372,
+    "ms_min": 216.7258346453309,
+    "gpu": "1746 MiB, 2 %"
+   },
+   "lean_graph": {
+    "ms_median": 34.20706745237112,
+    "ms_min": 33.4789976477623,
+    "gpu": "1836 MiB, 46 %"
+   }
+  },
+  {
+   "batch": 1,
+   "length": 32,
+   "hf_generate": {
+    "ms_median": 463.66022899746895,
+    "ms_min": 463.3572958409786,
+    "gpu": "1840 MiB, 14 %"
+   },
+   "lean_loop": {
+    "ms_median": 426.9506763666868,
+    "ms_min": 421.85949347913265,
+    "gpu": "1842 MiB, 15 %"
+   },
+   "lean_graph": {
+    "ms_median": 68.66083759814501,
+    "ms_min": 66.57798867672682,
+    "gpu": "1842 MiB, 99 %"
+   }
+  },
+  {
+   "batch": 1,
+   "length": 64,
+   "hf_generate": {
+    "ms_median": 925.893047824502,
+    "ms_min": 924.9079208821058,
+    "gpu": "1844 MiB, 15 %"
+   },
+   "lean_loop": {
+    "ms_median": 842.9369730874896,
+    "ms_min": 837.589499540627,
+    "gpu": "1848 MiB, 15 %"
+   },
+   "lean_graph": {
+    "ms_median": 133.2056224346161,
+    "ms_min": 133.19191802293062,
+    "gpu": "1848 MiB, 100 %"
+   }
+  },
+  {
+   "batch": 1,
+   "length": 128,
+   "hf_generate": {
+    "ms_median": 1849.9151803553104,
+    "ms_min": 1847.3631804808974,
+    "gpu": "1850 MiB, 16 %"
+   },
+   "lean_loop": {
+    "ms_median": 1665.717895142734,
+    "ms_min": 1664.9524932727218,
+    "gpu": "1858 MiB, 17 %"
+   },
+   "lean_graph": {
+    "ms_median": 265.81927575170994,
+    "ms_min": 265.8016048371792,
+    "gpu": "1858 MiB, 100 %"
+   }
+  },
+  {
+   "batch": 16,
+   "length": 16,
+   "hf_generate": {
+    "ms_median": 237.77633998543024,
+    "ms_min": 237.56946064531803,
+    "gpu": "1864 MiB, 22 %"
+   },
+   "lean_loop": {
+    "ms_median": 223.4792225062847,
+    "ms_min": 223.3545146882534,
+    "gpu": "1886 MiB, 24 %"
+   },
+   "lean_graph": {
+    "ms_median": 80.23566659539938,
+    "ms_min": 79.96728084981441,
+    "gpu": "2042 MiB, 100 %"
+   }
+  },
+  {
+   "batch": 16,
+   "length": 32,
+   "hf_generate": {
+    "ms_median": 473.4519738703966,
+    "ms_min": 473.1093281880021,
+    "gpu": "2092 MiB, 24 %"
+   },
+   "lean_loop": {
+    "ms_median": 438.72355856001377,
+    "ms_min": 433.49609058350325,
+    "gpu": "2132 MiB, 25 %"
+   },
+   "lean_graph": {
+    "ms_median": 160.09479947388172,
+    "ms_min": 160.00490728765726,
+    "gpu": "2132 MiB, 100 %"
+   }
+  },
+  {
+   "batch": 16,
+   "length": 64,
+   "hf_generate": {
+    "ms_median": 946.0327383130789,
+    "ms_min": 945.000252686441,
+    "gpu": "2192 MiB, 28 %"
+   },
+   "lean_loop": {
+    "ms_median": 863.40700276196,
+    "ms_min": 858.2214787602425,
+    "gpu": "2272 MiB, 30 %"
+   },
+   "lean_graph": {
+    "ms_median": 319.76910773664713,
+    "ms_min": 319.20602545142174,
+    "gpu": "2272 MiB, 100 %"
+   }
+  },
+  {
+   "batch": 16,
+   "length": 128,
+   "hf_generate": {
+    "ms_median": 1894.3309746682644,
+    "ms_min": 1890.5398594215512,
+    "gpu": "2272 MiB, 38 %"
+   },
+   "lean_loop": {
+    "ms_median": 1709.604548290372,
+    "ms_min": 1705.7569157332182,
+    "gpu": "2412 MiB, 40 %"
+   },
+   "lean_graph": {
+    "ms_median": 637.3169887810946,
+    "ms_min": 636.5395048633218,
+    "gpu": "2412 MiB, 100 %"
+   }
+  },
+  {
+   "batch": 64,
+   "length": 16,
+   "hf_generate": {
+    "ms_median": 238.2183512672782,
+    "ms_min": 237.95060720294714,
+    "gpu": "2412 MiB, 42 %"
+   },
+   "lean_loop": {
+    "ms_median": 223.0702107772231,
+    "ms_min": 222.76582568883896,
+    "gpu": "2412 MiB, 47 %"
+   },
+   "lean_graph": {
+    "ms_median": 208.58149137347937,
+    "ms_min": 207.84800220280886,
+    "gpu": "2730 MiB, 100 %"
+   }
+  },
+  {
+   "batch": 64,
+   "length": 32,
+   "hf_generate": {
+    "ms_median": 473.6060369759798,
+    "ms_min": 473.02945610135794,
+    "gpu": "2940 MiB, 47 %"
+   },
+   "lean_loop": {
+    "ms_median": 438.19233775138855,
+    "ms_min": 433.33082739263773,
+    "gpu": "3102 MiB, 50 %"
+   },
+   "lean_graph": {
+    "ms_median": 415.1211827993393,
+    "ms_min": 415.0272300466895,
+    "gpu": "3102 MiB, 96 %"
+   }
+  },
+  {
+   "batch": 64,
+   "length": 64,
+   "hf_generate": {
+    "ms_median": 946.4144371449947,
+    "ms_min": 945.7171428948641,
+    "gpu": "3210 MiB, 57 %"
+   },
+   "lean_loop": {
+    "ms_median": 863.342341966927,
+    "ms_min": 858.9607095345855,
+    "gpu": "3722 MiB, 63 %"
+   },
+   "lean_graph": {
+    "ms_median": 828.1596265733242,
+    "ms_min": 828.0339278280735,
+    "gpu": "3722 MiB, 100 %"
+   }
+  },
+  {
+   "batch": 64,
+   "length": 128,
+   "hf_generate": {
+    "ms_median": 1902.3791598156095,
+    "ms_min": 1901.7158728092909,
+    "gpu": "5148 MiB, 88 %"
+   },
+   "lean_loop": {
+    "ms_median": 1734.8964121192694,
+    "ms_min": 1732.4652150273323,
+    "gpu": "6324 MiB, 100 %"
+   },
+   "lean_graph": {
+    "ms_median": 1659.9352797493339,
+    "ms_min": 1659.6860261633992,
+    "gpu": "6324 MiB, 100 %"
+   }
+  }
+ ]
+}
